@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T02:00:45+00:00",
+ "generated": "2026-11-29T00:38:04+00:00",
  "repos": {
   "https://apt.mjh.im/": {
    "status": "ok",
@@ -19,19 +19,20 @@
   "https://xiangfeidexiaohuo.github.io/": {
    "status": "ok",
    "packages": 967,
-   "updated": "2026-11-26T02:13:02+00:00",
+   "updated": "2026-11-29T00:38:04+00:00",
    "latest": [
-    "com.dao.neofreebird.bht 7.3.2"
+    "com.dao.apptools15 2.9.8",
+    "com.dao.neofreebird.bht 7.3.2.1"
    ]
   },
   "http://apt.htv123.com/": {
    "status": "ok",
    "packages": 23,
-   "updated": "2026-11-28T02:00:45+00:00",
+   "updated": "2026-11-29T00:38:04+00:00",
    "latest": [
-    "com.xybp888.callassist16.dopamine 3.6.0",
-    "com.xybp888.callassist16.dopamine.roothide 3.6.0",
-    "com.xybp888.callassist17.dopamine 2.6.8"
+    "com.xybp888.callassist16.dopamine 3.6.1",
+    "com.xybp888.callassist16.dopamine.roothide 3.6.1",
+    "com.xybp888.callassist17.dopamine 2.6.9"
    ]
   },
   "https://jailrepo.initnil.com/": {
@@ -63,10 +64,10 @@
   "https://lenglengyu.com/": {
    "status": "ok",
    "packages": 1371,
-   "updated": "2026-11-28T02:00:45+00:00",
+   "updated": "2026-11-29T00:38:04+00:00",
    "latest": [
-    "com.lenglengyu.fileboxpro-rootless 1.0.0",
-    "com.lenglengyu.ysbrowserpro-rootless 1.1.7"
+    "com.lenglengyu.kugoumusic 0.0.5",
+    "com.lenglengyu.kugoumusic-rootless 0.0.5"
    ]
   },
   "https://flex2areo.github.io/": {
@@ -126,11 +127,11 @@
   "https://havoc.app/": {
    "status": "ok",
    "packages": 542,
-   "updated": "2026-11-28T02:00:45+00:00",
+   "updated": "2026-11-29T00:38:04+00:00",
    "latest": [
-    "com.reo.mystery 4.3.0",
-    "com.leftyfl1p.carbridge13 2.1.1",
-    "com.mystery.lslyrics 2.2"
+    "run.cheng.autopower 1.3.2",
+    "com.aadios.lasso 1.2.0",
+    "com.besiktasliseba.macstatusbaranddock 1.8.9"
    ]
   },
   "https://roothide.github.io/": {
@@ -143,12 +144,11 @@
   },
   "https://repo.cypwn.xyz/": {
    "status": "ok",
-   "packages": 1160,
-   "updated": "2026-11-28T02:00:45+00:00",
+   "packages": 1162,
+   "updated": "2026-11-29T00:38:04+00:00",
    "latest": [
-    "xyz.cypwn.1617 1.0.0",
-    "xyz.cypwn.reo 4.2.0",
-    "xyz.cypwn.tethera 1.3.0k"
+    "xyz.cypwn.dropletbanner 1.9.0",
+    "xyz.cypwn.lasso 1.2.0k"
    ]
   },
   "https://build.frida.re/": {
@@ -225,12 +225,12 @@
   },
   "http://repo.cydiabc.top/": {
    "status": "ok",
-   "packages": 3789,
-   "updated": "2026-11-28T02:00:45+00:00",
+   "packages": 3793,
+   "updated": "2026-11-29T00:38:04+00:00",
    "latest": [
-    "com.cydiabc.abcjailbreakbypass-roothide 1.0.0",
-    "com.cydiabc.abcjailbreakbypass-rootless 1.0.0",
-    "com.cydiabc.callassist16-roothide 3.6.0"
+    "com.cydiabc.callassist16-roothide 3.6.1",
+    "com.cydiabc.callassist16.dopamine 3.6.1",
+    "com.cydiabc.callassist17-roothide 2.6.9"
    ]
   },
   "https://repo.snailovet.com/": {
@@ -242,11 +242,10 @@
   "https://byg.iosios.net/": {
    "status": "ok",
    "packages": 964,
-   "updated": "2026-11-27T02:10:23+00:00",
+   "updated": "2026-11-29T00:38:04+00:00",
    "latest": [
-    "byg.iosios.net.sharehotspotvpn 1.2.2",
-    "byg.iosios.net.dyzs 2.3-3",
-    "byg.iosios.net.bloom 1.6k"
+    "byg.iosios.net.sharehotspotvpn 1.3.1",
+    "byg.iosios.net.dateinfo 2.2.4"
    ]
   },
   "https://trollstorex.github.io/repo/": {
@@ -280,10 +279,10 @@
   "https://sini921.github.io/": {
    "status": "ok",
    "packages": 209,
-   "updated": "2026-11-28T02:00:45+00:00",
+   "updated": "2026-11-29T00:38:04+00:00",
    "latest": [
-    "com.doubao.weatherclock 2.2.3",
-    "com.sini921.appstoretroller 0.1.2-10"
+    "com.doubao.weatherclock 2.2.4",
+    "com.sini921.lockscreenhelper 0.0.1-20"
    ]
   },
   "https://cydia.dumpapp.com/": {
@@ -345,12 +344,12 @@
   },
   "https://apt.cydiabc.top/": {
    "status": "ok",
-   "packages": 3789,
-   "updated": "2026-11-28T02:00:45+00:00",
+   "packages": 3793,
+   "updated": "2026-11-29T00:38:04+00:00",
    "latest": [
-    "com.cydiabc.abcjailbreakbypass-roothide 1.0.0",
-    "com.cydiabc.abcjailbreakbypass-rootless 1.0.0",
-    "com.cydiabc.callassist16-roothide 3.6.0"
+    "com.cydiabc.callassist16-roothide 3.6.1",
+    "com.cydiabc.callassist16.dopamine 3.6.1",
+    "com.cydiabc.callassist17-roothide 2.6.9"
    ]
   },
   "https://apt.razerxj.com/": {
@@ -422,13 +421,13 @@
    ]
   },
   "https://repo.susubaby.cn/": {
-   "status": "ok",
+   "status": "warn",
    "packages": 12,
    "updated": "2026-10-24T11:22:36+00:00",
    "latest": null
   },
   "https://apt.touchsprite.com/": {
-   "status": "warn",
+   "status": "ok",
    "packages": 2,
    "updated": "2026-11-19T01:13:08+00:00",
    "latest": [
@@ -458,9 +457,9 @@
   "https://poomsmart.github.io/repo/": {
    "status": "ok",
    "packages": 183,
-   "updated": "2026-11-19T01:13:08+00:00",
+   "updated": "2026-11-29T00:38:04+00:00",
    "latest": [
-    "com.ps.ytuhd 2.7.1"
+    "com.ps.youspeed 1.8.0"
    ]
   },
   "https://alias20.gitlab.io/apt/": {
@@ -544,14 +543,13 @@
   "http://cydia.ichitaso.com/": {
    "status": "ok",
    "packages": 111,
-   "updated": "2026-11-23T00:19:11+00:00",
+   "updated": "2026-11-29T00:38:04+00:00",
    "latest": [
-    "com.ichitaso.regitela 1.0.7",
-    "com.rileytestut.altdaemon 1.2.4"
+    "com.ichitaso.noncesetx 1.0.5"
    ]
   },
   "http://junesiphone.com/supersecret/": {
-   "status": "ok",
+   "status": "warn",
    "packages": 266,
    "updated": "2025-09-30T00:21:08+00:00",
    "latest": null
@@ -623,9 +621,9 @@
   "https://yourepo.com/": {
    "status": "ok",
    "packages": 2608,
-   "updated": "2026-11-28T02:00:45+00:00",
+   "updated": "2026-11-29T00:38:04+00:00",
    "latest": [
-    "com.i0stweak3r.ezcompleteui 7.2.32"
+    "com.i0stweak3r.ezcompleteui 7.2.38"
    ]
   },
   "https://brendonjkding.github.io/": {
@@ -649,9 +647,9 @@
   "https://axs.yourepo.com/": {
    "status": "ok",
    "packages": 307,
-   "updated": "2026-11-27T02:10:23+00:00",
+   "updated": "2026-11-29T00:38:04+00:00",
    "latest": [
-    "com.yourepo.axs.axssst 5.2.0-14"
+    "com.yourepo.axs.axssst 5.2.0-22"
    ]
   },
   "https://apt.bitilly.cn/": {
@@ -675,11 +673,11 @@
   "https://huayuarc.github.io/": {
    "status": "ok",
    "packages": 963,
-   "updated": "2026-11-28T02:00:45+00:00",
+   "updated": "2026-11-29T00:38:04+00:00",
    "latest": [
-    "com.charlieleung.watchpairingcompat 0.1.0",
-    "com.doubao.weatherclock 2.2.3",
-    "com.example.noticelisttweak 1.0.21+h2l1"
+    "com.example.noticelisttweak 1.0.27+h2l1",
+    "com.sharehotspotvpn.tweak 1.3.1",
+    "im.mjh.appbuyer 1.0.1"
    ]
   },
   "http://apt.iarrays.com/": {
@@ -840,9 +838,10 @@
   "https://apt.owngoal.dev/": {
    "status": "ok",
    "packages": 46,
-   "updated": "2026-11-28T02:00:45+00:00",
+   "updated": "2026-11-29T00:38:04+00:00",
    "latest": [
-    "wiki.qaq.kk 0.1.138"
+    "wiki.qaq.apelin 0.4.12",
+    "wiki.qaq.kk 0.1.139"
    ]
   },
   "https://biucheung.github.io/tellmyfriends/": {
@@ -910,18 +909,17 @@
   "https://i0s-tweak3r-betas.yourepo.com/": {
    "status": "ok",
    "packages": 72,
-   "updated": "2026-11-28T02:00:45+00:00",
+   "updated": "2026-11-29T00:38:04+00:00",
    "latest": [
-    "com.i0stweak3r.ezcompleteui 7.2.32"
+    "com.i0stweak3r.ezcompleteui 7.2.38"
    ]
   },
   "https://ichitaso.com/apt/": {
    "status": "ok",
    "packages": 111,
-   "updated": "2026-11-23T00:19:11+00:00",
+   "updated": "2026-11-29T00:38:04+00:00",
    "latest": [
-    "com.ichitaso.regitela 1.0.7",
-    "com.rileytestut.altdaemon 1.2.4"
+    "com.ichitaso.noncesetx 1.0.5"
    ]
   },
   "http://aquawu.github.io/igg/": {
@@ -1034,7 +1032,7 @@
    "latest": null
   },
   "https://check0ver.com/": {
-   "status": "ok",
+   "status": "warn",
    "packages": 2865,
    "updated": "2024-10-23T03:49:56+00:00",
    "latest": null
@@ -1048,8 +1046,11 @@
   "https://themepro.yourepo.com/": {
    "status": "ok",
    "packages": 2,
-   "updated": "2026-10-21T15:16:30+00:00",
-   "latest": null
+   "updated": "2026-11-29T00:38:04+00:00",
+   "latest": [
+    "com.yourepo.themepro.themepro-316 5.0.7",
+    "com.yourepo.themepro.themepro-316-rootless 5.0.7"
+   ]
   },
   "https://tweak.mario.net.in/": {
    "status": "ok",
@@ -1252,7 +1253,7 @@
    "latest": null
   },
   "https://arm64e.com/repo/rootless/": {
-   "status": "ok",
+   "status": "warn",
    "packages": 16,
    "updated": "2025-04-22T18:00:43+00:00",
    "latest": null
@@ -1950,7 +1951,7 @@
    "latest": null
   },
   "http://apt.mootjeuh.com/": {
-   "status": "ok",
+   "status": "warn",
    "packages": 7,
    "updated": "2015-11-08T18:39:54+00:00",
    "latest": null
@@ -2564,7 +2565,7 @@
    "latest": null
   },
   "https://tateu.net/repo/": {
-   "status": "ok",
+   "status": "warn",
    "packages": 104,
    "updated": "2025-05-17T23:35:44+00:00",
    "latest": null
