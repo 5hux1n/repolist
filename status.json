@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-01T08:57:49+00:00",
+ "generated": "2026-12-02T15:38:01+00:00",
  "repos": {
   "https://apt.mjh.im/": {
    "status": "ok",
-   "packages": 53,
-   "updated": "2026-12-01T08:57:49+00:00",
+   "packages": 55,
+   "updated": "2026-12-02T15:38:01+00:00",
    "latest": [
-    "im.mjh.xianyuadblock 3.2.7",
-    "im.mjh.xianyuadblock.roothide 3.2.7",
-    "uuhelper 1.0.5"
+    "im.mjh.uuvipunlock 1.0.0",
+    "im.mjh.uuvipunlock.roothide 1.0.0",
+    "im.mjh.fakeperm 9.0.3"
    ]
   },
   "https://opa334.github.io/": {
@@ -29,11 +29,11 @@
   "http://apt.htv123.com/": {
    "status": "ok",
    "packages": 23,
-   "updated": "2026-12-01T08:57:49+00:00",
+   "updated": "2026-12-02T15:38:01+00:00",
    "latest": [
-    "com.xybp888.callassist16.dopamine 3.6.3",
-    "com.xybp888.callassist16.dopamine.roothide 3.6.3",
-    "com.xybp888.callassist17.dopamine 2.7.1"
+    "com.xybp888.callassist16.dopamine 3.6.4",
+    "com.xybp888.callassist16.dopamine.roothide 3.6.4",
+    "com.xybp888.callassist17.dopamine 2.7.2"
    ]
   },
   "https://jailrepo.initnil.com/": {
@@ -67,11 +67,9 @@
   "https://lenglengyu.com/": {
    "status": "ok",
    "packages": 1371,
-   "updated": "2026-12-01T08:57:49+00:00",
+   "updated": "2026-12-02T15:38:01+00:00",
    "latest": [
-    "com.lenglengyu.hamhubpro-rootless 1.3.4",
-    "com.lenglengyu.readingopro-rootless 1.0.8",
-    "com.lenglengyu.shankapro-rootless 0.0.6"
+    "com.lenglengyu.shankapro-rootless 0.0.7"
    ]
   },
   "https://flex2areo.github.io/": {
@@ -131,11 +129,11 @@
   "https://havoc.app/": {
    "status": "ok",
    "packages": 543,
-   "updated": "2026-12-01T08:57:49+00:00",
+   "updated": "2026-12-02T15:38:01+00:00",
    "latest": [
-    "org.haxi0.lunar.reborn 1.2",
-    "com.foxfort.akino 1.0.7",
-    "com.aadios.anxietea 1.1.0"
+    "com.sergy.replyactions 3.0.3",
+    "com.mathelord.infobar 1.5.0",
+    "com.saihgupr.remotecompanion 4.6.1"
    ]
   },
   "https://roothide.github.io/": {
@@ -148,12 +146,11 @@
   },
   "https://repo.cypwn.xyz/": {
    "status": "ok",
-   "packages": 1162,
-   "updated": "2026-12-01T08:57:49+00:00",
+   "packages": 1164,
+   "updated": "2026-12-02T15:38:01+00:00",
    "latest": [
-    "xyz.cypwn.anxietea 1.1.0k",
-    "xyz.cypwn.bezelifypro 1.2.3k",
-    "xyz.cypwn.stackr 1.0.3k"
+    "xyz.cypwn.insulation 1.2.0",
+    "xyz.cypwn.lunar 1.2k"
    ]
   },
   "https://build.frida.re/": {
@@ -167,9 +164,9 @@
   "https://apt.alfhaily.me/": {
    "status": "ok",
    "packages": 1,
-   "updated": "2026-11-23T00:19:11+00:00",
+   "updated": "2026-12-02T15:38:01+00:00",
    "latest": [
-    "me.alfhaily.rocket 4.27.2"
+    "me.alfhaily.rocket 4.27.4"
    ]
   },
   "https://apt.fouadraheb.com/": {
@@ -181,7 +178,7 @@
    ]
   },
   "https://repo.palera.in/": {
-   "status": "dead",
+   "status": "ok",
    "packages": 18,
    "updated": "2026-10-18T21:31:30+00:00",
    "latest": null
@@ -230,12 +227,12 @@
   },
   "http://repo.cydiabc.top/": {
    "status": "ok",
-   "packages": 3799,
-   "updated": "2026-12-01T08:57:49+00:00",
+   "packages": 3802,
+   "updated": "2026-12-02T15:38:01+00:00",
    "latest": [
-    "com.cydiabc.callassist16-roothide 3.6.3",
-    "com.cydiabc.callassist16.dopamine 3.6.3",
-    "com.cydiabc.callassist17-roothide 2.7.1"
+    "com.cydiabc.anxietea-rootless 1.1.0",
+    "com.cydiabc.lunar-rootless 1.2-1",
+    "com.cydiabc.quanqiuchaoxipro-roothide 5.0-1"
    ]
   },
   "https://repo.snailovet.com/": {
@@ -282,11 +279,12 @@
   },
   "https://sini921.github.io/": {
    "status": "ok",
-   "packages": 209,
-   "updated": "2026-12-01T08:57:49+00:00",
+   "packages": 190,
+   "updated": "2026-12-02T15:38:01+00:00",
    "latest": [
-    "com.jiboteng.weatherclock 2.3.3",
-    "com.sini921.kayokolite 4.3.3-7"
+    "com.jiboteng.weatherclock 2.3.4",
+    "com.sini921.kayokolite 4.3.3-14",
+    "com.sini921.lockscreenhelper 0.0.1-21"
    ]
   },
   "https://cydia.dumpapp.com/": {
@@ -350,12 +348,12 @@
   },
   "https://apt.cydiabc.top/": {
    "status": "ok",
-   "packages": 3799,
-   "updated": "2026-12-01T08:57:49+00:00",
+   "packages": 3802,
+   "updated": "2026-12-02T15:38:01+00:00",
    "latest": [
-    "com.cydiabc.callassist16-roothide 3.6.3",
-    "com.cydiabc.callassist16.dopamine 3.6.3",
-    "com.cydiabc.callassist17-roothide 2.7.1"
+    "com.cydiabc.anxietea-rootless 1.1.0",
+    "com.cydiabc.lunar-rootless 1.2-1",
+    "com.cydiabc.quanqiuchaoxipro-roothide 5.0-1"
    ]
   },
   "https://apt.razerxj.com/": {
@@ -429,8 +427,10 @@
   "https://repo.susubaby.cn/": {
    "status": "ok",
    "packages": 12,
-   "updated": "2026-10-24T11:22:36+00:00",
-   "latest": null
+   "updated": "2026-12-02T15:38:01+00:00",
+   "latest": [
+    "com.jkclub.app 1.0.6"
+   ]
   },
   "https://apt.touchsprite.com/": {
    "status": "ok",
@@ -500,10 +500,10 @@
   },
   "https://0xkuj.yourepo.com/": {
    "status": "ok",
-   "packages": 52,
-   "updated": "2026-11-15T23:23:11+00:00",
+   "packages": 53,
+   "updated": "2026-12-02T15:38:01+00:00",
    "latest": [
-    "com.0xkuj.iparanger 2.8.2"
+    "com.0xkuj.wabotox 1.0.0"
    ]
   },
   "http://tigisoftware.com/repo/": {
@@ -627,9 +627,10 @@
   "https://yourepo.com/": {
    "status": "ok",
    "packages": 2608,
-   "updated": "2026-11-30T01:20:20+00:00",
+   "updated": "2026-12-02T15:38:01+00:00",
    "latest": [
-    "com.i0stweak3r.ezcompleteui 7.2.39"
+    "com.0xkuj.wabotox 1.0.0",
+    "com.i0stweak3r.ezcompleteui 7.2.42"
    ]
   },
   "https://brendonjkding.github.io/": {
@@ -678,12 +679,12 @@
   },
   "https://huayuarc.github.io/": {
    "status": "ok",
-   "packages": 971,
-   "updated": "2026-12-01T08:57:49+00:00",
+   "packages": 978,
+   "updated": "2026-12-02T15:38:01+00:00",
    "latest": [
-    "com.fluoxetine.luros 1.0.6",
-    "com.hierarch.dykiller 0.7.4",
-    "com.jiboteng.weatherclock 2.3.3"
+    "com.dafeiyu.homebackring 3.19",
+    "com.doimty.urlschemeguard 0.6.2",
+    "com.doimty.vedette 1.1.15-1"
    ]
   },
   "http://apt.iarrays.com/": {
@@ -737,10 +738,11 @@
   },
   "https://michaelmelita1.github.io/": {
    "status": "ok",
-   "packages": 22,
-   "updated": "2026-11-26T02:13:02+00:00",
+   "packages": 19,
+   "updated": "2026-12-02T15:38:01+00:00",
    "latest": [
-    "com.michaelmelita1.interactivesiri 0.4.0"
+    "com.michaelmelita1.airdropforever 0.1.0",
+    "com.michaelmelita1.bettercam64 1.0.0"
    ]
   },
   "https://repo.misty.moe/apt/": {
@@ -800,9 +802,9 @@
   "https://wkkyy00.github.io/": {
    "status": "ok",
    "packages": 470,
-   "updated": "2026-11-25T03:02:28+00:00",
+   "updated": "2026-12-02T15:38:01+00:00",
    "latest": [
-    "com.wkk.fakesignalbar 1.0-1"
+    "com.jkclub.app 1.0.5"
    ]
   },
   "https://level3tjg.me/repo/": {
@@ -844,10 +846,9 @@
   "https://apt.owngoal.dev/": {
    "status": "ok",
    "packages": 46,
-   "updated": "2026-12-01T08:57:49+00:00",
+   "updated": "2026-12-02T15:38:01+00:00",
    "latest": [
-    "wiki.qaq.ighostvt 1.6.43-456",
-    "wiki.qaq.kk 0.1.142"
+    "wiki.qaq.kk 0.1.144"
    ]
   },
   "https://biucheung.github.io/tellmyfriends/": {
@@ -914,10 +915,10 @@
   },
   "https://i0s-tweak3r-betas.yourepo.com/": {
    "status": "ok",
-   "packages": 72,
-   "updated": "2026-11-30T01:20:20+00:00",
+   "packages": 71,
+   "updated": "2026-12-02T15:38:01+00:00",
    "latest": [
-    "com.i0stweak3r.ezcompleteui 7.2.39"
+    "com.i0stweak3r.ezcompleteui 7.2.42"
    ]
   },
   "https://ichitaso.com/apt/": {
@@ -1347,10 +1348,10 @@
   },
   "https://crctdd.github.io/repo/": {
    "status": "ok",
-   "packages": 146,
-   "updated": "2026-12-01T08:57:49+00:00",
+   "packages": 147,
+   "updated": "2026-12-02T15:38:01+00:00",
    "latest": [
-    "com.crctdd.device-privacy 0.0.1"
+    "com.doimty.vedette 1.1.15-1"
    ]
   },
   "https://creaturesurvive.github.io/": {
@@ -1394,11 +1395,10 @@
   "https://doimty.github.io/": {
    "status": "ok",
    "packages": 44,
-   "updated": "2026-11-10T02:08:39+00:00",
+   "updated": "2026-12-02T15:38:01+00:00",
    "latest": [
-    "com.0xkuj.ccadsbegone.roothide 1.5",
-    "com.anthopak.appaze3 1.0.1",
-    "com.baiy.switchtheme 1.0.0"
+    "com.doimty.urlschemeguard 0.6.2",
+    "com.doimty.vedette 1.1.15-1"
    ]
   },
   "https://droomone.github.io/": {
@@ -1722,7 +1722,7 @@
    "latest": null
   },
   "https://cydia.joedj.net/": {
-   "status": "warn",
+   "status": "ok",
    "packages": 4,
    "updated": "2014-11-25T02:25:39+00:00",
    "latest": null
@@ -1910,7 +1910,7 @@
    "latest": null
   },
   "https://mbo42.com/repo/": {
-   "status": "ok",
+   "status": "warn",
    "packages": 6,
    "updated": "2022-06-07T08:23:42+00:00",
    "latest": null
@@ -1952,7 +1952,7 @@
    "latest": null
   },
   "https://miroppb.com/repo/": {
-   "status": "ok",
+   "status": "warn",
    "packages": 1,
    "updated": "2024-10-15T15:28:01+00:00",
    "latest": null
@@ -2314,7 +2314,7 @@
    "latest": null
   },
   "https://rejail.ru/": {
-   "status": "ok",
+   "status": "warn",
    "packages": 888,
    "updated": "2025-05-08T16:22:08+00:00",
    "latest": null
