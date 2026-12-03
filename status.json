@@ -1,14 +1,13 @@
 {
- "generated": "2026-12-02T15:38:01+00:00",
+ "generated": "2026-12-03T20:10:46+00:00",
  "repos": {
   "https://apt.mjh.im/": {
    "status": "ok",
    "packages": 55,
-   "updated": "2026-12-02T15:38:01+00:00",
+   "updated": "2026-12-03T20:10:46+00:00",
    "latest": [
-    "im.mjh.uuvipunlock 1.0.0",
-    "im.mjh.uuvipunlock.roothide 1.0.0",
-    "im.mjh.fakeperm 9.0.3"
+    "im.mjh.xianyuadblock 3.2.8",
+    "im.mjh.xianyuadblock.roothide 3.2.8"
    ]
   },
   "https://opa334.github.io/": {
@@ -20,10 +19,11 @@
   "https://xiangfeidexiaohuo.github.io/": {
    "status": "ok",
    "packages": 967,
-   "updated": "2026-11-29T00:38:04+00:00",
+   "updated": "2026-12-03T20:10:46+00:00",
    "latest": [
-    "com.dao.apptools15 2.9.8",
-    "com.dao.neofreebird.bht 7.3.2.1"
+    "com.dao.spotify 7.5.1",
+    "com.dao.neofreebird.bht 7.4.0",
+    "com.dao.ytkace 1.1.9.1"
    ]
   },
   "http://apt.htv123.com/": {
@@ -67,9 +67,9 @@
   "https://lenglengyu.com/": {
    "status": "ok",
    "packages": 1371,
-   "updated": "2026-12-02T15:38:01+00:00",
+   "updated": "2026-12-03T20:10:46+00:00",
    "latest": [
-    "com.lenglengyu.shankapro-rootless 0.0.7"
+    "com.lenglengyu.eplayerxpro-rootless 0.0.8"
    ]
   },
   "https://flex2areo.github.io/": {
@@ -107,11 +107,10 @@
   },
   "https://repo.chariz.com/": {
    "status": "ok",
-   "packages": 186,
-   "updated": "2026-11-06T00:16:37+00:00",
+   "packages": 187,
+   "updated": "2026-12-03T20:10:46+00:00",
    "latest": [
-    "com.antonym.deck 1.2.0",
-    "com.antonym.drift 1.1.0"
+    "com.antonym.lineup 1.0.0"
    ]
   },
   "https://getzbra.com/repo/": {
@@ -147,18 +146,18 @@
   "https://repo.cypwn.xyz/": {
    "status": "ok",
    "packages": 1164,
-   "updated": "2026-12-02T15:38:01+00:00",
+   "updated": "2026-12-03T20:10:46+00:00",
    "latest": [
-    "xyz.cypwn.insulation 1.2.0",
-    "xyz.cypwn.lunar 1.2k"
+    "xyz.cypwn.panoramicview 1.1.5k",
+    "xyz.cypwn.replyactions 3.0.3k"
    ]
   },
   "https://build.frida.re/": {
    "status": "ok",
    "packages": 1,
-   "updated": "2026-12-01T08:57:49+00:00",
+   "updated": "2026-12-03T20:10:46+00:00",
    "latest": [
-    "re.frida.server 17.30.0"
+    "re.frida.server 17.30.2"
    ]
   },
   "https://apt.alfhaily.me/": {
@@ -172,9 +171,9 @@
   "https://apt.fouadraheb.com/": {
    "status": "ok",
    "packages": 8,
-   "updated": "2026-11-30T01:20:20+00:00",
+   "updated": "2026-12-03T20:10:46+00:00",
    "latest": [
-    "com.fouadraheb.watusi 1.1"
+    "com.fouadraheb.regram 7.3"
    ]
   },
   "https://repo.palera.in/": {
@@ -227,12 +226,12 @@
   },
   "http://repo.cydiabc.top/": {
    "status": "ok",
-   "packages": 3802,
-   "updated": "2026-12-02T15:38:01+00:00",
+   "packages": 3805,
+   "updated": "2026-12-03T20:10:46+00:00",
    "latest": [
-    "com.cydiabc.anxietea-rootless 1.1.0",
-    "com.cydiabc.lunar-rootless 1.2-1",
-    "com.cydiabc.quanqiuchaoxipro-roothide 5.0-1"
+    "com.cydiabc.audiorecorderxs-rootless 5.2-18",
+    "com.cydiabc.callassist16-roothide 3.6.4",
+    "com.cydiabc.callassist16.dopamine 3.6.4"
    ]
   },
   "https://repo.snailovet.com/": {
@@ -243,10 +242,12 @@
   },
   "https://byg.iosios.net/": {
    "status": "ok",
-   "packages": 964,
-   "updated": "2026-12-01T08:57:49+00:00",
+   "packages": 966,
+   "updated": "2026-12-03T20:10:46+00:00",
    "latest": [
-    "byg.iosios.net.dateinfo 2.3.3"
+    "byg.iosios.net.dateinfo 2.3.5",
+    "byg.iosios.net.HBWechatHelper.rootlless 2.2.1",
+    "byg.iosios.net.uuhelper 1.0.5"
    ]
   },
   "https://trollstorex.github.io/repo/": {
@@ -279,12 +280,11 @@
   },
   "https://sini921.github.io/": {
    "status": "ok",
-   "packages": 190,
-   "updated": "2026-12-02T15:38:01+00:00",
+   "packages": 191,
+   "updated": "2026-12-03T20:10:46+00:00",
    "latest": [
-    "com.jiboteng.weatherclock 2.3.4",
-    "com.sini921.kayokolite 4.3.3-14",
-    "com.sini921.lockscreenhelper 0.0.1-21"
+    "com.jiboteng.weatherclock 2.3.5",
+    "local.jibo.batteryicon 0.4.5"
    ]
   },
   "https://cydia.dumpapp.com/": {
@@ -314,12 +314,12 @@
   },
   "https://axs66.github.io/pro/": {
    "status": "ok",
-   "packages": 446,
-   "updated": "2026-12-01T08:57:49+00:00",
+   "packages": 451,
+   "updated": "2026-12-03T20:10:46+00:00",
    "latest": [
-    "com.axs.snapper4 5.2.0-67",
-    "com.axs.zljfilter 5.2.0-1",
-    "re.frida.server 17.28.1"
+    "com.Axs.abcjailbreakbypass 1.0.0",
+    "com.Axs.ccbjailbreakshield 1.0.0",
+    "com.Axs.icbcjailbreakbypass 1.0.0"
    ]
   },
   "https://zlw555.github.io/repo/": {
@@ -348,32 +348,32 @@
   },
   "https://apt.cydiabc.top/": {
    "status": "ok",
-   "packages": 3802,
-   "updated": "2026-12-02T15:38:01+00:00",
+   "packages": 3805,
+   "updated": "2026-12-03T20:10:46+00:00",
    "latest": [
-    "com.cydiabc.anxietea-rootless 1.1.0",
-    "com.cydiabc.lunar-rootless 1.2-1",
-    "com.cydiabc.quanqiuchaoxipro-roothide 5.0-1"
+    "com.cydiabc.audiorecorderxs-rootless 5.2-18",
+    "com.cydiabc.callassist16-roothide 3.6.4",
+    "com.cydiabc.callassist16.dopamine 3.6.4"
    ]
   },
   "https://apt.razerxj.com/": {
    "status": "ok",
    "packages": 124,
-   "updated": "2026-11-10T02:08:39+00:00",
+   "updated": "2026-12-03T20:10:46+00:00",
    "latest": [
-    "com.ioscjamg.rootless31 31",
-    "com.ioscjamg.rootfull31 31",
-    "com.ioscjamg.roothide31 31"
+    "com.ioscj.amg35.rootless 35",
+    "com.ioscj.amg.rootfull 35",
+    "com.ioscj.amg.roothid35 35"
    ]
   },
   "https://apt.iosxj.com/": {
    "status": "ok",
    "packages": 107,
-   "updated": "2026-11-10T02:08:39+00:00",
+   "updated": "2026-12-03T20:10:46+00:00",
    "latest": [
-    "com.iosxjamg.rootless31 31",
-    "com.iosxjamg.rootfull31 31",
-    "com.iosxjamg.roothide31 31"
+    "com.iosxj.amg35.rootless 35",
+    "com.iosxj.amg35.rootfull 35",
+    "com.iosxj.amg35.roothide 35"
    ]
   },
   "http://apt.ucfake.com/": {
@@ -427,9 +427,9 @@
   "https://repo.susubaby.cn/": {
    "status": "ok",
    "packages": 12,
-   "updated": "2026-12-02T15:38:01+00:00",
+   "updated": "2026-12-03T20:10:46+00:00",
    "latest": [
-    "com.jkclub.app 1.0.6"
+    "com.jkclub.app 1.0.7"
    ]
   },
   "https://apt.touchsprite.com/": {
@@ -501,9 +501,9 @@
   "https://0xkuj.yourepo.com/": {
    "status": "ok",
    "packages": 53,
-   "updated": "2026-12-02T15:38:01+00:00",
+   "updated": "2026-12-03T20:10:46+00:00",
    "latest": [
-    "com.0xkuj.wabotox 1.0.0"
+    "com.0xkuj.wabotox 1.0.1"
    ]
   },
   "http://tigisoftware.com/repo/": {
@@ -627,10 +627,10 @@
   "https://yourepo.com/": {
    "status": "ok",
    "packages": 2608,
-   "updated": "2026-12-02T15:38:01+00:00",
+   "updated": "2026-12-03T20:10:46+00:00",
    "latest": [
-    "com.0xkuj.wabotox 1.0.0",
-    "com.i0stweak3r.ezcompleteui 7.2.42"
+    "com.0xkuj.wabotox 1.0.1",
+    "com.i0stweak3r.ezcompleteui 7.2.43"
    ]
   },
   "https://brendonjkding.github.io/": {
@@ -653,12 +653,10 @@
   },
   "https://axs.yourepo.com/": {
    "status": "ok",
-   "packages": 311,
-   "updated": "2026-11-30T01:20:20+00:00",
+   "packages": 312,
+   "updated": "2026-12-03T20:10:46+00:00",
    "latest": [
-    "com.yourepo.axs.applock 1.0.23",
-    "com.yourepo.axs.duodock 1.0.5",
-    "com.yourepo.axs.safesim 1.2"
+    "com.yourepo.axs.notificationglass 5.2.0-7"
    ]
   },
   "https://apt.bitilly.cn/": {
@@ -672,19 +670,20 @@
   "https://mlgm66.github.io/": {
    "status": "ok",
    "packages": 29,
-   "updated": "2026-11-30T01:20:20+00:00",
+   "updated": "2026-12-03T20:10:46+00:00",
    "latest": [
-    "com.mlgm.clippa 1.2"
+    "com.mlgm.actra 2.0.0",
+    "com.mlgm.clone 0.9"
    ]
   },
   "https://huayuarc.github.io/": {
    "status": "ok",
    "packages": 978,
-   "updated": "2026-12-02T15:38:01+00:00",
+   "updated": "2026-12-03T20:10:46+00:00",
    "latest": [
-    "com.dafeiyu.homebackring 3.19",
-    "com.doimty.urlschemeguard 0.6.2",
-    "com.doimty.vedette 1.1.15-1"
+    "com.dy778.douyin 1.1-4",
+    "com.jiboteng.weatherclock 2.3.5",
+    "com.jkclub.app 1.0.7"
    ]
   },
   "http://apt.iarrays.com/": {
@@ -802,9 +801,9 @@
   "https://wkkyy00.github.io/": {
    "status": "ok",
    "packages": 470,
-   "updated": "2026-12-02T15:38:01+00:00",
+   "updated": "2026-12-03T20:10:46+00:00",
    "latest": [
-    "com.jkclub.app 1.0.5"
+    "com.jkclub.app 1.0.7"
    ]
   },
   "https://level3tjg.me/repo/": {
@@ -846,9 +845,9 @@
   "https://apt.owngoal.dev/": {
    "status": "ok",
    "packages": 46,
-   "updated": "2026-12-02T15:38:01+00:00",
+   "updated": "2026-12-03T20:10:46+00:00",
    "latest": [
-    "wiki.qaq.kk 0.1.144"
+    "wiki.qaq.kk 0.1.146"
    ]
   },
   "https://biucheung.github.io/tellmyfriends/": {
@@ -916,9 +915,9 @@
   "https://i0s-tweak3r-betas.yourepo.com/": {
    "status": "ok",
    "packages": 71,
-   "updated": "2026-12-02T15:38:01+00:00",
+   "updated": "2026-12-03T20:10:46+00:00",
    "latest": [
-    "com.i0stweak3r.ezcompleteui 7.2.42"
+    "com.i0stweak3r.ezcompleteui 7.2.43"
    ]
   },
   "https://ichitaso.com/apt/": {
@@ -1157,11 +1156,10 @@
   },
   "https://al3raqe.github.io/": {
    "status": "ok",
-   "packages": 209,
-   "updated": "2026-12-01T08:57:49+00:00",
+   "packages": 208,
+   "updated": "2026-12-03T20:10:46+00:00",
    "latest": [
-    "com.fahd.fahdtelepremium 1.0.0",
-    "com.fahd.fahdtwitter 2.0.4"
+    "com.fahd.fahdtwitter 3.0.0"
    ]
   },
   "https://leftyfl1p.github.io/": {
@@ -1910,7 +1908,7 @@
    "latest": null
   },
   "https://mbo42.com/repo/": {
-   "status": "warn",
+   "status": "ok",
    "packages": 6,
    "updated": "2022-06-07T08:23:42+00:00",
    "latest": null
@@ -2314,7 +2312,7 @@
    "latest": null
   },
   "https://rejail.ru/": {
-   "status": "warn",
+   "status": "ok",
    "packages": 888,
    "updated": "2025-05-08T16:22:08+00:00",
    "latest": null
