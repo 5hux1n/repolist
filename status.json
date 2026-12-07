@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T00:57:41+00:00",
+ "generated": "2026-12-07T01:12:42+00:00",
  "repos": {
   "https://apt.mjh.im/": {
    "status": "ok",
@@ -19,11 +19,9 @@
   "https://xiangfeidexiaohuo.github.io/": {
    "status": "ok",
    "packages": 967,
-   "updated": "2026-12-03T20:10:46+00:00",
+   "updated": "2026-12-07T01:12:42+00:00",
    "latest": [
-    "com.dao.spotify 7.5.1",
-    "com.dao.neofreebird.bht 7.4.0",
-    "com.dao.ytkace 1.1.9.1"
+    "com.dao.ytkace 1.2.0"
    ]
   },
   "http://apt.htv123.com/": {
@@ -67,18 +65,17 @@
   "https://lenglengyu.com/": {
    "status": "ok",
    "packages": 1371,
-   "updated": "2026-12-06T00:57:41+00:00",
+   "updated": "2026-12-07T01:12:42+00:00",
    "latest": [
-    "com.lenglengyu.shankapro-rootless 0.0.8"
+    "com.lenglengyu.ysbrowserpro-rootless 1.1.8"
    ]
   },
   "https://flex2areo.github.io/": {
    "status": "ok",
    "packages": 7,
-   "updated": "2026-11-28T02:00:45+00:00",
+   "updated": "2026-12-07T01:12:42+00:00",
    "latest": [
-    "com.flex2areo.apptools15rootless 2.9.8",
-    "com.flex2areo.apptools15roothide 2.9.8"
+    "com.apptools.lite.rootless 1.0.5"
    ]
   },
   "https://invalidunit.github.io/repo/": {
@@ -108,10 +105,9 @@
   "https://repo.chariz.com/": {
    "status": "ok",
    "packages": 188,
-   "updated": "2026-12-06T00:57:41+00:00",
+   "updated": "2026-12-07T01:12:42+00:00",
    "latest": [
-    "com.antonym.deck 1.3.0",
-    "com.antonym.lineup 1.1.0"
+    "com.teslaman3092.popoutbuttons 1.1"
    ]
   },
   "https://getzbra.com/repo/": {
@@ -146,12 +142,10 @@
   },
   "https://repo.cypwn.xyz/": {
    "status": "ok",
-   "packages": 1172,
-   "updated": "2026-12-06T00:57:41+00:00",
+   "packages": 1173,
+   "updated": "2026-12-07T01:12:42+00:00",
    "latest": [
-    "xyz.cypwn.lingua 0.4",
-    "xyz.cypwn.swipedeck 0.6.8-10k",
-    "xyz.cypwn.ultrashift 1.0.1k"
+    "xyz.cypwn.notifycustom 1.5.3k"
    ]
   },
   "https://build.frida.re/": {
@@ -165,9 +159,9 @@
   "https://apt.alfhaily.me/": {
    "status": "ok",
    "packages": 1,
-   "updated": "2026-12-02T15:38:01+00:00",
+   "updated": "2026-12-07T01:12:42+00:00",
    "latest": [
-    "me.alfhaily.rocket 4.27.4"
+    "me.alfhaily.rocket 4.27.5"
    ]
   },
   "https://apt.fouadraheb.com/": {
@@ -228,12 +222,12 @@
   },
   "http://repo.cydiabc.top/": {
    "status": "ok",
-   "packages": 3800,
-   "updated": "2026-12-06T00:57:41+00:00",
+   "packages": 3802,
+   "updated": "2026-12-07T01:12:42+00:00",
    "latest": [
-    "com.cydiabc.callassist16-roothide 3.6.5",
-    "com.cydiabc.callassist16.dopamine 3.6.5",
-    "com.cydiabc.callassist17-roothide 2.7.3"
+    "com.cydiabc.appdecrypt-roothide 1.4.2-1",
+    "com.cydiabc.appdecrypt-rootless 1.4.2-1",
+    "com.cydiabc.czzswechat 2.9.7"
    ]
   },
   "https://repo.snailovet.com/": {
@@ -257,7 +251,7 @@
    "latest": null
   },
   "https://wwg135.github.io/": {
-   "status": "warn",
+   "status": "dead",
    "packages": 356,
    "updated": "2026-11-06T00:16:37+00:00",
    "latest": [
@@ -291,10 +285,10 @@
   "https://cydia.dumpapp.com/": {
    "status": "ok",
    "packages": 2,
-   "updated": "2026-12-06T00:57:41+00:00",
+   "updated": "2026-12-07T01:12:42+00:00",
    "latest": [
-    "com.dumpapp.wechat-rootless 2.9.6",
-    "com.dumpapp.wechat 2.9.6"
+    "com.dumpapp.wechat-rootless 2.9.7",
+    "com.dumpapp.wechat 2.9.7"
    ]
   },
   "https://qi-ting-zhang.github.io/sileo/": {
@@ -318,10 +312,10 @@
   "https://axs66.github.io/pro/": {
    "status": "ok",
    "packages": 453,
-   "updated": "2026-12-06T00:57:41+00:00",
+   "updated": "2026-12-07T01:12:42+00:00",
    "latest": [
-    "com.Axs.keyboardcat 5.2.0-2",
-    "com.axs.keyboardcat 5.2.0-10"
+    "com.axs.awemepro 5.2.0-132",
+    "com.axs.keyboardcat 5.2.0-19"
    ]
   },
   "https://zlw555.github.io/repo/": {
@@ -350,12 +344,12 @@
   },
   "https://apt.cydiabc.top/": {
    "status": "ok",
-   "packages": 3800,
-   "updated": "2026-12-06T00:57:41+00:00",
+   "packages": 3802,
+   "updated": "2026-12-07T01:12:42+00:00",
    "latest": [
-    "com.cydiabc.callassist16-roothide 3.6.5",
-    "com.cydiabc.callassist16.dopamine 3.6.5",
-    "com.cydiabc.callassist17-roothide 2.7.3"
+    "com.cydiabc.appdecrypt-roothide 1.4.2-1",
+    "com.cydiabc.appdecrypt-rootless 1.4.2-1",
+    "com.cydiabc.czzswechat 2.9.7"
    ]
   },
   "https://apt.razerxj.com/": {
@@ -544,17 +538,17 @@
    "latest": null
   },
   "https://repo.daus.ch/": {
-   "status": "warn",
+   "status": "dead",
    "packages": 7,
    "updated": "2020-07-12T18:02:13+00:00",
    "latest": null
   },
   "http://cydia.ichitaso.com/": {
    "status": "ok",
-   "packages": 112,
-   "updated": "2026-12-05T01:47:43+00:00",
+   "packages": 111,
+   "updated": "2026-12-07T01:12:42+00:00",
    "latest": [
-    "com.ichitaso.fakeclockup 1.0.0"
+    "com.ichitaso.youtubepatcher 0.8"
    ]
   },
   "http://junesiphone.com/supersecret/": {
@@ -610,7 +604,7 @@
    "latest": null
   },
   "http://repo.qqtlr.com/": {
-   "status": "warn",
+   "status": "dead",
    "packages": 765,
    "updated": "2026-02-02T06:43:09+00:00",
    "latest": null
@@ -656,9 +650,10 @@
   "https://axs.yourepo.com/": {
    "status": "ok",
    "packages": 313,
-   "updated": "2026-12-06T00:57:41+00:00",
+   "updated": "2026-12-07T01:12:42+00:00",
    "latest": [
-    "com.yourepo.axs.keyboardcat 5.2.0-10"
+    "com.yourepo.axs.awemepro 5.2.0-132",
+    "com.yourepo.axs.keyboardcat 5.2.0-19"
    ]
   },
   "https://apt.bitilly.cn/": {
@@ -680,12 +675,12 @@
   },
   "https://huayuarc.github.io/": {
    "status": "ok",
-   "packages": 996,
-   "updated": "2026-12-06T00:57:41+00:00",
+   "packages": 1003,
+   "updated": "2026-12-07T01:12:42+00:00",
    "latest": [
-    "com.Axs.keyboardcat 5.2.0-2",
-    "com.axs.keyboardcat 5.2.0-10",
-    "com.be-huge.bullet 1.0.10"
+    "com.bvn.niceios.rl 1.0.0",
+    "com.dafeiyu.homebackring 4.5",
+    "com.dafeiyu.keybar 2.0.24"
    ]
   },
   "http://apt.iarrays.com/": {
@@ -795,7 +790,7 @@
    "latest": null
   },
   "https://zerui18.github.io/zx02/": {
-   "status": "warn",
+   "status": "dead",
    "packages": 8,
    "updated": "2023-05-10T05:42:00+00:00",
    "latest": null
@@ -803,11 +798,9 @@
   "https://wkkyy00.github.io/": {
    "status": "ok",
    "packages": 472,
-   "updated": "2026-12-06T00:57:41+00:00",
+   "updated": "2026-12-07T01:12:42+00:00",
    "latest": [
-    "com.wkk.aaaaaaaaaa0000 1.0-1",
-    "com.wkk.copylogx 1.2-3",
-    "com.wkk.keyboardcatx 1.0-4"
+    "com.wkk.keyboardcatx 1.0-5"
    ]
   },
   "https://level3tjg.me/repo/": {
@@ -849,9 +842,9 @@
   "https://apt.owngoal.dev/": {
    "status": "ok",
    "packages": 46,
-   "updated": "2026-12-06T00:57:41+00:00",
+   "updated": "2026-12-07T01:12:42+00:00",
    "latest": [
-    "wiki.qaq.kk 0.1.148"
+    "wiki.qaq.kk 0.1.150"
    ]
   },
   "https://biucheung.github.io/tellmyfriends/": {
@@ -926,7 +919,7 @@
   },
   "https://ichitaso.com/apt/": {
    "status": "ok",
-   "packages": 112,
+   "packages": 111,
    "updated": "2026-12-05T01:47:43+00:00",
    "latest": [
     "com.ichitaso.fakeclockup 1.0.0"
@@ -1350,12 +1343,12 @@
   },
   "https://crctdd.github.io/repo/": {
    "status": "ok",
-   "packages": 151,
-   "updated": "2026-12-06T00:57:41+00:00",
+   "packages": 153,
+   "updated": "2026-12-07T01:12:42+00:00",
    "latest": [
-    "com.crctdd.compass-hook 0.0.1",
-    "com.crctdd.memtrim 0.1.2",
-    "com.crctdd.pyvideo 0.0.6"
+    "com.crctdd.memtrim 0.1.3",
+    "com.crctdd.nctapclear 0.0.2",
+    "com.doimty.insulation 0.1.43.3"
    ]
   },
   "https://creaturesurvive.github.io/": {
@@ -1399,9 +1392,9 @@
   "https://doimty.github.io/": {
    "status": "ok",
    "packages": 44,
-   "updated": "2026-12-05T01:47:43+00:00",
+   "updated": "2026-12-07T01:12:42+00:00",
    "latest": [
-    "com.doimty.nrmanager 2.0.6"
+    "com.doimty.insulation 0.1.43.3"
    ]
   },
   "https://droomone.github.io/": {
@@ -1611,7 +1604,7 @@
    "latest": null
   },
   "https://marcoianne.github.io/": {
-   "status": "warn",
+   "status": "dead",
    "packages": 2,
    "updated": "2019-04-28T19:08:16+00:00",
    "latest": null
@@ -1913,7 +1906,7 @@
    "latest": null
   },
   "https://mbo42.com/repo/": {
-   "status": "ok",
+   "status": "warn",
    "packages": 6,
    "updated": "2022-06-07T08:23:42+00:00",
    "latest": null
@@ -1955,7 +1948,7 @@
    "latest": null
   },
   "https://miroppb.com/repo/": {
-   "status": "warn",
+   "status": "dead",
    "packages": 1,
    "updated": "2024-10-15T15:28:01+00:00",
    "latest": null
@@ -2231,7 +2224,7 @@
    "latest": null
   },
   "https://cydia.ppsspp.org/": {
-   "status": "warn",
+   "status": "dead",
    "packages": 2,
    "updated": "2019-01-30T14:39:32+00:00",
    "latest": null
