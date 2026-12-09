@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T06:28:56+00:00",
+ "generated": "2026-12-09T04:06:48+00:00",
  "repos": {
   "https://apt.mjh.im/": {
    "status": "ok",
@@ -28,11 +28,11 @@
   "http://apt.htv123.com/": {
    "status": "ok",
    "packages": 23,
-   "updated": "2026-12-08T06:28:56+00:00",
+   "updated": "2026-12-09T04:06:48+00:00",
    "latest": [
-    "com.xybp888.callassist16.dopamine 3.6.7",
-    "com.xybp888.callassist16.dopamine.roothide 3.6.7",
-    "com.xybp888.callassist17.dopamine 2.7.5"
+    "com.xybp888.callassist16.dopamine 3.6.8",
+    "com.xybp888.callassist16.dopamine.roothide 3.6.8",
+    "com.xybp888.callassist17.dopamine 2.7.6"
    ]
   },
   "https://jailrepo.initnil.com/": {
@@ -107,9 +107,9 @@
   "https://repo.chariz.com/": {
    "status": "ok",
    "packages": 188,
-   "updated": "2026-12-07T01:12:42+00:00",
+   "updated": "2026-12-09T04:06:48+00:00",
    "latest": [
-    "com.teslaman3092.popoutbuttons 1.1"
+    "com.sensetechlab.duodash 1.1.7.2"
    ]
   },
   "https://getzbra.com/repo/": {
@@ -127,11 +127,9 @@
   "https://havoc.app/": {
    "status": "ok",
    "packages": 543,
-   "updated": "2026-12-08T06:28:56+00:00",
+   "updated": "2026-12-09T04:06:48+00:00",
    "latest": [
-    "com.whoops.dynamicseth 1.0.3",
-    "com.besiktasliseba.macstatusbaranddock 1.8.9.5",
-    "com.82flex.panoramicview 1.2.5"
+    "com.saihgupr.remotecompanion 4.7.0"
    ]
   },
   "https://roothide.github.io/": {
@@ -144,20 +142,19 @@
   },
   "https://repo.cypwn.xyz/": {
    "status": "ok",
-   "packages": 1173,
-   "updated": "2026-12-08T06:28:56+00:00",
+   "packages": 1175,
+   "updated": "2026-12-09T04:06:48+00:00",
    "latest": [
-    "xyz.cypwn.accentcustom 2.2.1",
-    "xyz.cypwn.dynamicseth 1.0.3k",
-    "xyz.cypwn.panoramicview 1.2.5k"
+    "xyz.cypwn.duodash 1.1.7.2k",
+    "xyz.cypwn.watusiunleashed 0.5.1k"
    ]
   },
   "https://build.frida.re/": {
    "status": "ok",
    "packages": 1,
-   "updated": "2026-12-05T01:47:43+00:00",
+   "updated": "2026-12-09T04:06:48+00:00",
    "latest": [
-    "re.frida.server 17.31.0"
+    "re.frida.server 17.31.1"
    ]
   },
   "https://apt.alfhaily.me/": {
@@ -227,11 +224,11 @@
   "http://repo.cydiabc.top/": {
    "status": "ok",
    "packages": 3804,
-   "updated": "2026-12-08T06:28:56+00:00",
+   "updated": "2026-12-09T04:06:48+00:00",
    "latest": [
-    "com.cydiabc.deck-rootless 1.3.0",
-    "com.cydiabc.dynamicseth-rootless 1.0.3",
-    "com.cydiabc.shankapro-roothide 5.0-1"
+    "com.cydiabc.callassist16-roothide 3.6.8",
+    "com.cydiabc.callassist16.dopamine 3.6.8",
+    "com.cydiabc.callassist17-roothide 2.7.6"
    ]
   },
   "https://repo.snailovet.com/": {
@@ -290,10 +287,10 @@
   "https://cydia.dumpapp.com/": {
    "status": "ok",
    "packages": 2,
-   "updated": "2026-12-07T01:12:42+00:00",
+   "updated": "2026-12-09T04:06:48+00:00",
    "latest": [
-    "com.dumpapp.wechat-rootless 2.9.7",
-    "com.dumpapp.wechat 2.9.7"
+    "com.dumpapp.wechat-rootless 2.9.8",
+    "com.dumpapp.wechat 2.9.8"
    ]
   },
   "https://qi-ting-zhang.github.io/sileo/": {
@@ -314,12 +311,12 @@
   },
   "https://axs66.github.io/pro/": {
    "status": "ok",
-   "packages": 456,
-   "updated": "2026-12-08T06:28:56+00:00",
+   "packages": 461,
+   "updated": "2026-12-09T04:06:48+00:00",
    "latest": [
-    "com.Axs.glasssuitex 1.5",
-    "com.Axs.kuropet 1.14.11",
-    "com.axs.kongzhidiy 9.9.9"
+    "com.Axs.appsession 0.8.11",
+    "com.Axs.dynamicfx 1.0.8",
+    "com.Axs.dyskin 1.7.2"
    ]
   },
   "https://zlw555.github.io/repo/": {
@@ -349,11 +346,11 @@
   "https://apt.cydiabc.top/": {
    "status": "ok",
    "packages": 3804,
-   "updated": "2026-12-08T06:28:56+00:00",
+   "updated": "2026-12-09T04:06:48+00:00",
    "latest": [
-    "com.cydiabc.deck-rootless 1.3.0",
-    "com.cydiabc.dynamicseth-rootless 1.0.3",
-    "com.cydiabc.shankapro-roothide 5.0-1"
+    "com.cydiabc.callassist16-roothide 3.6.8",
+    "com.cydiabc.callassist16.dopamine 3.6.8",
+    "com.cydiabc.callassist17-roothide 2.7.6"
    ]
   },
   "https://apt.razerxj.com/": {
@@ -405,11 +402,11 @@
    "latest": null
   },
   "https://aptso.cn/": {
-   "status": "warn",
+   "status": "ok",
    "packages": 840,
-   "updated": "2026-11-12T01:32:27+00:00",
+   "updated": "2026-12-09T04:06:48+00:00",
    "latest": [
-    "aptso.cn.aptsoHome 1.0.1"
+    "aptso.cn.txspnoads 7.5.1"
    ]
   },
   "https://invalidunit.github.io/archive_25mao/": {
@@ -430,14 +427,14 @@
   },
   "https://repo.susubaby.cn/": {
    "status": "ok",
-   "packages": 12,
+   "packages": 11,
    "updated": "2026-12-08T06:28:56+00:00",
    "latest": [
     "com.jkclub.app 1.0.8"
    ]
   },
   "https://apt.touchsprite.com/": {
-   "status": "warn",
+   "status": "ok",
    "packages": 2,
    "updated": "2026-11-19T01:13:08+00:00",
    "latest": [
@@ -553,9 +550,9 @@
   "http://cydia.ichitaso.com/": {
    "status": "ok",
    "packages": 111,
-   "updated": "2026-12-07T01:12:42+00:00",
+   "updated": "2026-12-09T04:06:48+00:00",
    "latest": [
-    "com.ichitaso.youtubepatcher 0.8"
+    "com.ichitaso.youtubepatcher 0.9"
    ]
   },
   "http://junesiphone.com/supersecret/": {
@@ -683,12 +680,12 @@
   },
   "https://huayuarc.github.io/": {
    "status": "ok",
-   "packages": 1013,
-   "updated": "2026-12-08T06:28:56+00:00",
+   "packages": 1016,
+   "updated": "2026-12-09T04:06:48+00:00",
    "latest": [
-    "com.binglan.kongzhidiy 9.9.9",
-    "com.crctdd.dasx 0.0.5",
-    "com.crctdd.memtrim 0.1.3"
+    "com.banana.ipadkeyboard 0.1.4",
+    "com.crctdd.detent 0.0.1",
+    "com.crctdd.invisinotif 0.0.1"
    ]
   },
   "http://apt.iarrays.com/": {
@@ -850,9 +847,9 @@
   "https://apt.owngoal.dev/": {
    "status": "ok",
    "packages": 46,
-   "updated": "2026-12-08T06:28:56+00:00",
+   "updated": "2026-12-09T04:06:48+00:00",
    "latest": [
-    "wiki.qaq.kk 0.1.151"
+    "wiki.qaq.kk 0.1.158"
    ]
   },
   "https://biucheung.github.io/tellmyfriends/": {
@@ -929,9 +926,9 @@
   "https://ichitaso.com/apt/": {
    "status": "ok",
    "packages": 111,
-   "updated": "2026-12-08T06:28:56+00:00",
+   "updated": "2026-12-09T04:06:48+00:00",
    "latest": [
-    "com.ichitaso.youtubepatcher 0.8"
+    "com.ichitaso.youtubepatcher 0.9"
    ]
   },
   "http://aquawu.github.io/igg/": {
@@ -1352,12 +1349,12 @@
   },
   "https://crctdd.github.io/repo/": {
    "status": "ok",
-   "packages": 155,
-   "updated": "2026-12-08T06:28:56+00:00",
+   "packages": 157,
+   "updated": "2026-12-09T04:06:48+00:00",
    "latest": [
-    "com.crctdd.dasx 0.0.5",
-    "com.doimty.fiona 0.4-3",
-    "org.coolstar.libhooker 1.6.9-27"
+    "com.crctdd.detent 0.0.1",
+    "com.crctdd.invisinotif 0.0.1",
+    "com.doimty.insulation 0.1.43.5"
    ]
   },
   "https://creaturesurvive.github.io/": {
@@ -1401,11 +1398,10 @@
   "https://doimty.github.io/": {
    "status": "ok",
    "packages": 46,
-   "updated": "2026-12-08T06:28:56+00:00",
+   "updated": "2026-12-09T04:06:48+00:00",
    "latest": [
-    "com.doimty.fiona 0.4-3",
-    "com.doimty.insulation 0.1.43.5",
-    "com.doimty.nrmanager 2.0.9"
+    "org.coolstar.libhooker-configurator 1.5.9",
+    "org.coolstar.libhooker 1.6.9-35"
    ]
   },
   "https://droomone.github.io/": {
