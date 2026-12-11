@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T08:18:59+00:00",
+ "generated": "2026-12-11T09:43:59+00:00",
  "repos": {
   "https://apt.mjh.im/": {
    "status": "ok",
@@ -45,10 +45,11 @@
   },
   "https://rootless.002599.xyz/": {
    "status": "ok",
-   "packages": 39,
-   "updated": "2026-12-10T08:18:59+00:00",
+   "packages": 38,
+   "updated": "2026-12-11T09:43:59+00:00",
    "latest": [
-    "cn.zqbb.hello.keyboardport 1.1.2"
+    "cn.zqbb.hello.quick.panel 1.5.0-6",
+    "org.coolstar.libhooker 1.6.9-25+roothide"
    ]
   },
   "https://laileld.github.io/repo/": {
@@ -66,11 +67,11 @@
   "https://lenglengyu.com/": {
    "status": "ok",
    "packages": 1372,
-   "updated": "2026-12-10T08:18:59+00:00",
+   "updated": "2026-12-11T09:43:59+00:00",
    "latest": [
-    "com.lenglengyu.damapro-rootless 1.1.3",
-    "com.lenglengyu.ifbaspro-rootless 0.0.1",
-    "com.lenglengyu.jufengxjpro-rootless 0.0.8"
+    "com.lenglengyu.dazzpro-rootless 1.0.9",
+    "com.lenglengyu.kugougnb 0.0.7",
+    "com.lenglengyu.kugougnb-rootless 0.0.7"
    ]
   },
   "https://flex2areo.github.io/": {
@@ -100,9 +101,11 @@
   "https://apt.82flex.com/": {
    "status": "ok",
    "packages": 34,
-   "updated": "2026-12-08T06:28:56+00:00",
+   "updated": "2026-12-11T09:43:59+00:00",
    "latest": [
-    "com.82flex.panoramicview 1.2.5"
+    "com.82flex.panoramicview 1.2.7",
+    "com.82flex.touchvis 4.3",
+    "wiki.qaq.trapp.jb 4.8-3683"
    ]
   },
   "https://repo.chariz.com/": {
@@ -128,11 +131,9 @@
   "https://havoc.app/": {
    "status": "ok",
    "packages": 543,
-   "updated": "2026-12-10T08:18:59+00:00",
+   "updated": "2026-12-11T09:43:59+00:00",
    "latest": [
-    "com.torrekie.battman 1.1.0.2",
-    "com.cercube.ios 6.7.0",
-    "com.besiktasliseba.macstatusbaranddock 1.8.9.6"
+    "com.aronsz26.lockscreenrestore 1.9.8"
    ]
   },
   "https://roothide.github.io/": {
@@ -145,11 +146,11 @@
   },
   "https://repo.cypwn.xyz/": {
    "status": "ok",
-   "packages": 1177,
-   "updated": "2026-12-10T08:18:59+00:00",
+   "packages": 1179,
+   "updated": "2026-12-11T09:43:59+00:00",
    "latest": [
-    "xyz.cypwn.shortmoji3 3.0.9",
-    "xyz.cypwn.snap 0.6.2"
+    "xyz.cypwn.edgering 1.1.1k",
+    "xyz.cypwn.ultralivewidgets 1.0.6k"
    ]
   },
   "https://build.frida.re/": {
@@ -171,9 +172,9 @@
   "https://apt.fouadraheb.com/": {
    "status": "ok",
    "packages": 8,
-   "updated": "2026-12-08T06:28:56+00:00",
+   "updated": "2026-12-11T09:43:59+00:00",
    "latest": [
-    "com.fouadraheb.watusi 1.2"
+    "com.fouadraheb.regram 7.4"
    ]
   },
   "https://repo.palera.in/": {
@@ -226,12 +227,12 @@
   },
   "http://repo.cydiabc.top/": {
    "status": "ok",
-   "packages": 3811,
-   "updated": "2026-12-10T08:18:59+00:00",
+   "packages": 3813,
+   "updated": "2026-12-11T09:43:59+00:00",
    "latest": [
-    "com.cydiabc.callassist16-roothide 3.7.0",
-    "com.cydiabc.callassist16.dopamine 3.7.0",
-    "com.cydiabc.callassist17-roothide 2.7.8"
+    "com.cydiabc.dykiller 0.7.7",
+    "com.cydiabc.dykiller-roothide 0.7.7",
+    "com.cydiabc.dykiller-rootless 0.7.7"
    ]
   },
   "https://repo.snailovet.com/": {
@@ -242,10 +243,12 @@
   },
   "https://byg.iosios.net/": {
    "status": "ok",
-   "packages": 969,
-   "updated": "2026-12-10T08:18:59+00:00",
+   "packages": 970,
+   "updated": "2026-12-11T09:43:59+00:00",
    "latest": [
-    "byg.iosios.net.batteryicon 1.0.41"
+    "byg.iosios.net.releasefugu15 6.3.2-1",
+    "byg.iosios.net.mg.pavo 1.2.3",
+    "byg.iosios.net.keyboardcat 5.2.0-10"
    ]
   },
   "https://trollstorex.github.io/repo/": {
@@ -270,10 +273,11 @@
   },
   "https://rootless.zq666.eu.org/": {
    "status": "ok",
-   "packages": 39,
-   "updated": "2026-12-10T08:18:59+00:00",
+   "packages": 38,
+   "updated": "2026-12-11T09:43:59+00:00",
    "latest": [
-    "cn.zqbb.hello.keyboardport 1.1.2"
+    "cn.zqbb.hello.quick.panel 1.5.0-6",
+    "org.coolstar.libhooker 1.6.9-25+roothide"
    ]
   },
   "https://sini921.github.io/": {
@@ -312,10 +316,12 @@
   },
   "https://axs66.github.io/pro/": {
    "status": "ok",
-   "packages": 461,
-   "updated": "2026-12-10T08:18:59+00:00",
+   "packages": 468,
+   "updated": "2026-12-11T09:43:59+00:00",
    "latest": [
-    "org.coolstar.sileo 5.2.0-27"
+    "com.Axs.appicondance 5.2.0-3",
+    "com.Axs.edgering 1.1.1",
+    "com.Axs.keyboardport 1.1.2"
    ]
   },
   "https://zlw555.github.io/repo/": {
@@ -344,12 +350,12 @@
   },
   "https://apt.cydiabc.top/": {
    "status": "ok",
-   "packages": 3811,
-   "updated": "2026-12-10T08:18:59+00:00",
+   "packages": 3813,
+   "updated": "2026-12-11T09:43:59+00:00",
    "latest": [
-    "com.cydiabc.callassist16-roothide 3.7.0",
-    "com.cydiabc.callassist16.dopamine 3.7.0",
-    "com.cydiabc.callassist17-roothide 2.7.8"
+    "com.cydiabc.dykiller 0.7.7",
+    "com.cydiabc.dykiller-roothide 0.7.7",
+    "com.cydiabc.dykiller-rootless 0.7.7"
    ]
   },
   "https://apt.razerxj.com/": {
@@ -433,7 +439,7 @@
    ]
   },
   "https://apt.touchsprite.com/": {
-   "status": "warn",
+   "status": "ok",
    "packages": 2,
    "updated": "2026-11-19T01:13:08+00:00",
    "latest": [
@@ -463,9 +469,9 @@
   "https://poomsmart.github.io/repo/": {
    "status": "ok",
    "packages": 184,
-   "updated": "2026-12-08T06:28:56+00:00",
+   "updated": "2026-12-11T09:43:59+00:00",
    "latest": [
-    "com.ps.polyfills 2.36.2"
+    "com.ps.polyfills 2.36.3"
    ]
   },
   "https://alias20.gitlab.io/apt/": {
@@ -627,9 +633,9 @@
   "https://yourepo.com/": {
    "status": "ok",
    "packages": 2609,
-   "updated": "2026-12-10T08:18:59+00:00",
+   "updated": "2026-12-11T09:43:59+00:00",
    "latest": [
-    "com.i0stweak3r.ezcompleteui 7.2.50"
+    "com.i0stweak3r.ezcompleteui 7.2.52"
    ]
   },
   "https://brendonjkding.github.io/": {
@@ -677,12 +683,12 @@
   },
   "https://huayuarc.github.io/": {
    "status": "ok",
-   "packages": 1019,
-   "updated": "2026-12-10T08:18:59+00:00",
+   "packages": 1012,
+   "updated": "2026-12-11T09:43:59+00:00",
    "latest": [
-    "com.brkr1.tweaks.betterccvpn 3.6",
-    "com.crctdd.choicy-whitelist 1.5.4-13",
-    "com.crctdd.tailscale-zh 0.0.1"
+    "com.aronsz26.lockscreenrestore 1.9.7+lunar1-1",
+    "com.dafeiyu.tapbackm 1.0",
+    "com.hierarch.dykiller 0.7.7"
    ]
   },
   "http://apt.iarrays.com/": {
@@ -720,7 +726,7 @@
   },
   "https://m4fn3.github.io/repo/": {
    "status": "ok",
-   "packages": 20,
+   "packages": 18,
    "updated": "2026-12-10T08:18:59+00:00",
    "latest": [
     "com.m4fn3.k2geisland 1.2.0"
@@ -842,10 +848,9 @@
   "https://apt.owngoal.dev/": {
    "status": "ok",
    "packages": 46,
-   "updated": "2026-12-10T08:18:59+00:00",
+   "updated": "2026-12-11T09:43:59+00:00",
    "latest": [
-    "wiki.qaq.ighostvt 1.6.43-459",
-    "wiki.qaq.kk 0.1.159"
+    "wiki.qaq.ighostvt 1.6.44-461"
    ]
   },
   "https://biucheung.github.io/tellmyfriends/": {
@@ -913,9 +918,9 @@
   "https://i0s-tweak3r-betas.yourepo.com/": {
    "status": "ok",
    "packages": 72,
-   "updated": "2026-12-10T08:18:59+00:00",
+   "updated": "2026-12-11T09:43:59+00:00",
    "latest": [
-    "com.i0stweak3r.ezcompleteui 7.2.50"
+    "com.i0stweak3r.ezcompleteui 7.2.52"
    ]
   },
   "https://ichitaso.com/apt/": {
@@ -935,11 +940,11 @@
   "https://iosgods.com/repo/": {
    "status": "ok",
    "packages": 3,
-   "updated": "2026-12-10T08:18:59+00:00",
+   "updated": "2026-12-11T09:43:59+00:00",
    "latest": [
-    "com.gamegod.igg 0.8.9.7",
-    "com.gamegod.igg.roothide 0.8.9.7",
-    "com.gamegod.igg.rootless 0.8.9.7"
+    "com.gamegod.igg 0.8.9.8",
+    "com.gamegod.igg.roothide 0.8.9.8",
+    "com.gamegod.igg.rootless 0.8.9.8"
    ]
   },
   "https://liam.page/apt/": {
@@ -1050,10 +1055,10 @@
   "https://themepro.yourepo.com/": {
    "status": "ok",
    "packages": 2,
-   "updated": "2026-11-29T00:38:04+00:00",
+   "updated": "2026-12-11T09:43:59+00:00",
    "latest": [
-    "com.yourepo.themepro.themepro-316 5.0.7",
-    "com.yourepo.themepro.themepro-316-rootless 5.0.7"
+    "com.yourepo.themepro.themepro-316 5.1.8",
+    "com.yourepo.themepro.themepro-316-rootless 5.1.8"
    ]
   },
   "https://tweak.mario.net.in/": {
@@ -1313,10 +1318,9 @@
   "https://deb.hotbrainapp.com/": {
    "status": "ok",
    "packages": 11,
-   "updated": "2026-12-10T08:18:59+00:00",
+   "updated": "2026-12-11T09:43:59+00:00",
    "latest": [
-    "net.joebruce.FakePicture 1.9.2.13",
-    "net.joebruce.RespringHelper 1.5.6.5"
+    "net.joebruce.RespringHelper 1.5.6.7"
    ]
   },
   "https://cydia.ceadd.ca/": {
@@ -1345,12 +1349,11 @@
   },
   "https://crctdd.github.io/repo/": {
    "status": "ok",
-   "packages": 158,
-   "updated": "2026-12-10T08:18:59+00:00",
+   "packages": 159,
+   "updated": "2026-12-11T09:43:59+00:00",
    "latest": [
-    "com.crctdd.tailscale-zh 0.0.1",
-    "com.doimty.fiona 0.4-4",
-    "org.coolstar.libhooker-configurator 1.5.9.3"
+    "com.doimty.insulation 0.1.43.6",
+    "com.opa334.choicy 1.5.4"
    ]
   },
   "https://creaturesurvive.github.io/": {
