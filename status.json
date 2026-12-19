@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T22:47:09+00:00",
+ "generated": "2026-12-19T22:07:29+00:00",
  "repos": {
   "https://apt.mjh.im/": {
    "status": "ok",
@@ -30,11 +30,11 @@
   "http://apt.htv123.com/": {
    "status": "ok",
    "packages": 23,
-   "updated": "2026-12-18T22:47:09+00:00",
+   "updated": "2026-12-19T22:07:29+00:00",
    "latest": [
-    "com.xybp888.callassist16.dopamine 3.7.8",
-    "com.xybp888.callassist16.dopamine.roothide 3.7.8",
-    "com.xybp888.callassist17.dopamine 2.8.6"
+    "com.xybp888.callassist16.dopamine 3.7.9",
+    "com.xybp888.callassist16.dopamine.roothide 3.7.9",
+    "com.xybp888.callassist17.dopamine 2.8.7"
    ]
   },
   "https://jailrepo.initnil.com/": {
@@ -103,18 +103,19 @@
   "https://apt.82flex.com/": {
    "status": "ok",
    "packages": 34,
-   "updated": "2026-12-15T14:40:32+00:00",
+   "updated": "2026-12-19T22:07:29+00:00",
    "latest": [
-    "com.82flex.panoramicview 1.2.8",
-    "wiki.qaq.trapp.jb 4.8.1-3700"
+    "com.82flex.panoramicview 1.2.9",
+    "wiki.qaq.trapp.jb 4.8.2-3712"
    ]
   },
   "https://repo.chariz.com/": {
    "status": "ok",
    "packages": 190,
-   "updated": "2026-12-17T22:48:55+00:00",
+   "updated": "2026-12-19T22:07:29+00:00",
    "latest": [
-    "com.fpt.mousetrap 1.1.1"
+    "com.antonym.glint 1.7.0",
+    "com.antonym.drift 1.2.0"
    ]
   },
   "https://getzbra.com/repo/": {
@@ -149,10 +150,12 @@
   },
   "https://repo.cypwn.xyz/": {
    "status": "ok",
-   "packages": 1229,
-   "updated": "2026-12-18T22:47:09+00:00",
+   "packages": 1230,
+   "updated": "2026-12-19T22:07:29+00:00",
    "latest": [
-    "xyz.cypwn.tracecue 1.0.2k"
+    "xyz.cypwn.alwayslit 1.0.0k",
+    "xyz.cypwn.panoramicview 1.2.9k",
+    "xyz.cypwn.trapp 4.8.2-3712k"
    ]
   },
   "https://build.frida.re/": {
@@ -229,12 +232,12 @@
   },
   "http://repo.cydiabc.top/": {
    "status": "ok",
-   "packages": 3820,
-   "updated": "2026-12-18T22:47:09+00:00",
+   "packages": 3824,
+   "updated": "2026-12-19T22:07:29+00:00",
    "latest": [
-    "com.cydiabc.callassist16-roothide 3.7.7",
-    "com.cydiabc.callassist16.dopamine 3.7.7",
-    "com.cydiabc.callassist17-roothide 2.8.5"
+    "com.cydiabc.alwayslit-rootless 1.0.0",
+    "com.cydiabc.callassist16-roothide 3.7.8",
+    "com.cydiabc.callassist16.dopamine 3.7.8"
    ]
   },
   "https://repo.snailovet.com/": {
@@ -245,10 +248,12 @@
   },
   "https://byg.iosios.net/": {
    "status": "ok",
-   "packages": 974,
-   "updated": "2026-12-18T22:47:09+00:00",
+   "packages": 976,
+   "updated": "2026-12-19T22:07:29+00:00",
    "latest": [
-    "byg.iosios.net.sileotranslate 0.1.0-beta3"
+    "byg.iosios.net.telegramnoforceupdate 1.0.0",
+    "byg.iosios.net.sileotranslate.roothide 0.1.0-beta3",
+    "byg.iosios.net.dumpapp.wechat 3.0.0"
    ]
   },
   "https://trollstorex.github.io/repo/": {
@@ -283,11 +288,11 @@
   },
   "https://sini921.github.io/": {
    "status": "ok",
-   "packages": 195,
-   "updated": "2026-12-18T22:47:09+00:00",
+   "packages": 196,
+   "updated": "2026-12-19T22:07:29+00:00",
    "latest": [
-    "com.jiboteng.sileotranslate 0.1.0-beta3",
-    "com.sini921.randommagic 0.0.1-7"
+    "com.jiboteng.split 0.7.8",
+    "com.jiboteng.weatherclock 2.4.0"
    ]
   },
   "https://cydia.dumpapp.com/": {
@@ -302,9 +307,9 @@
   "https://qi-ting-zhang.github.io/sileo/": {
    "status": "ok",
    "packages": 111,
-   "updated": "2026-12-10T08:18:59+00:00",
+   "updated": "2026-12-19T22:07:29+00:00",
    "latest": [
-    "local.amap.twotabs 1.3.2"
+    "local.amap.twotabs 1.4.1"
    ]
   },
   "https://ketty0725.github.io/repo/": {
@@ -351,12 +356,12 @@
   },
   "https://apt.cydiabc.top/": {
    "status": "ok",
-   "packages": 3820,
-   "updated": "2026-12-18T22:47:09+00:00",
+   "packages": 3824,
+   "updated": "2026-12-19T22:07:29+00:00",
    "latest": [
-    "com.cydiabc.callassist16-roothide 3.7.7",
-    "com.cydiabc.callassist16.dopamine 3.7.7",
-    "com.cydiabc.callassist17-roothide 2.8.5"
+    "com.cydiabc.alwayslit-rootless 1.0.0",
+    "com.cydiabc.callassist16-roothide 3.7.8",
+    "com.cydiabc.callassist16.dopamine 3.7.8"
    ]
   },
   "https://apt.razerxj.com/": {
@@ -470,11 +475,11 @@
   "https://poomsmart.github.io/repo/": {
    "status": "ok",
    "packages": 186,
-   "updated": "2026-12-17T22:48:55+00:00",
+   "updated": "2026-12-19T22:07:29+00:00",
    "latest": [
-    "com.ps.blurrybadges 1.5.5",
-    "com.ps.emojiport10resources 1.10.0",
-    "com.ps.frontmostapp 1.0.0"
+    "com.ps.camelapsedplus 1.0.2",
+    "com.ps.cameramodes 1.2.3",
+    "com.ps.recordntorch 1.8.5"
    ]
   },
   "https://alias20.gitlab.io/apt/": {
@@ -502,13 +507,13 @@
    "latest": null
   },
   "https://cydiageek.yourepo.com/": {
-   "status": "ok",
+   "status": "warn",
    "packages": 408,
    "updated": "2026-10-21T15:01:24+00:00",
    "latest": null
   },
   "https://0xkuj.yourepo.com/": {
-   "status": "ok",
+   "status": "warn",
    "packages": 53,
    "updated": "2026-12-17T22:48:55+00:00",
    "latest": [
@@ -538,9 +543,9 @@
   "https://nathan4s.lol/repo/": {
    "status": "ok",
    "packages": 35,
-   "updated": "2026-12-18T22:47:09+00:00",
+   "updated": "2026-12-19T22:07:29+00:00",
    "latest": [
-    "com.nathan.restartcarplay 1.2"
+    "com.nathan.dynamicnotland 1.4.3"
    ]
   },
   "https://opa334.github.io/beta/": {
@@ -636,7 +641,7 @@
    "latest": null
   },
   "https://yourepo.com/": {
-   "status": "ok",
+   "status": "warn",
    "packages": 2608,
    "updated": "2026-12-18T22:47:09+00:00",
    "latest": [
@@ -662,7 +667,7 @@
    "latest": null
   },
   "https://axs.yourepo.com/": {
-   "status": "ok",
+   "status": "warn",
    "packages": 315,
    "updated": "2026-12-18T22:47:09+00:00",
    "latest": [
@@ -682,15 +687,15 @@
   "https://mlgm66.github.io/": {
    "status": "ok",
    "packages": 30,
-   "updated": "2026-12-14T08:35:48+00:00",
+   "updated": "2026-12-19T22:07:29+00:00",
    "latest": [
-    "com.mlgm.clippa 1.2.1",
-    "com.mlgm.idata 1.3.8",
-    "com.mlgm.ilog 1.3.2"
+    "com.mlgm.clippa 1.3",
+    "com.mlgm.fila 1.2.4",
+    "com.mlgm.idata 1.3.9"
    ]
   },
   "https://huayuarc.github.io/": {
-   "status": "warn",
+   "status": "dead",
    "packages": 2,
    "updated": "2026-12-17T00:58:30+00:00",
    "latest": [
@@ -732,10 +737,10 @@
   },
   "https://m4fn3.github.io/repo/": {
    "status": "ok",
-   "packages": 18,
-   "updated": "2026-12-10T08:18:59+00:00",
+   "packages": 19,
+   "updated": "2026-12-19T22:07:29+00:00",
    "latest": [
-    "com.m4fn3.k2geisland 1.2.0"
+    "cn.m4fn3.k2geisland 1.2.0"
    ]
   },
   "http://repo.rpgfarm.com/": {
@@ -809,9 +814,9 @@
   "https://wkkyy00.github.io/": {
    "status": "ok",
    "packages": 473,
-   "updated": "2026-12-14T08:35:48+00:00",
+   "updated": "2026-12-19T22:07:29+00:00",
    "latest": [
-    "com.wkk.wechatx 2.6-9"
+    "com.wkk.wechatx 2.7-0"
    ]
   },
   "https://level3tjg.me/repo/": {
@@ -853,9 +858,11 @@
   "https://apt.owngoal.dev/": {
    "status": "ok",
    "packages": 46,
-   "updated": "2026-12-18T22:47:09+00:00",
+   "updated": "2026-12-19T22:07:29+00:00",
    "latest": [
-    "wiki.qaq.kk 0.1.168"
+    "wiki.qaq.apelin 0.4.18",
+    "wiki.qaq.fila 0.8.6",
+    "wiki.qaq.kk 0.1.169"
    ]
   },
   "https://biucheung.github.io/tellmyfriends/": {
@@ -901,7 +908,7 @@
    "latest": null
   },
   "https://foxfort.yourepo.com/": {
-   "status": "ok",
+   "status": "warn",
    "packages": 3,
    "updated": "2026-10-21T15:16:28+00:00",
    "latest": null
@@ -921,7 +928,7 @@
    "latest": null
   },
   "https://i0s-tweak3r-betas.yourepo.com/": {
-   "status": "ok",
+   "status": "warn",
    "packages": 71,
    "updated": "2026-12-18T22:47:09+00:00",
    "latest": [
@@ -1019,13 +1026,13 @@
    "latest": null
   },
   "https://dada.yourepo.com/": {
-   "status": "ok",
+   "status": "warn",
    "packages": 72,
    "updated": "2026-10-21T15:16:31+00:00",
    "latest": null
   },
   "https://soda-ldz.yourepo.com/": {
-   "status": "ok",
+   "status": "warn",
    "packages": 115,
    "updated": "2026-10-21T15:16:30+00:00",
    "latest": null
@@ -1058,7 +1065,7 @@
    "latest": null
   },
   "https://themepro.yourepo.com/": {
-   "status": "ok",
+   "status": "warn",
    "packages": 2,
    "updated": "2026-12-11T09:43:59+00:00",
    "latest": [
@@ -1265,7 +1272,7 @@
    "latest": null
   },
   "https://arm64-debs.yourepo.com/": {
-   "status": "ok",
+   "status": "warn",
    "packages": 28,
    "updated": "2026-10-26T14:06:31+00:00",
    "latest": null
@@ -1295,7 +1302,7 @@
    "latest": null
   },
   "https://0xash.yourepo.com/": {
-   "status": "ok",
+   "status": "warn",
    "packages": 32,
    "updated": "2026-10-26T14:06:32+00:00",
    "latest": null
@@ -1327,9 +1334,9 @@
   "https://deb.hotbrainapp.com/": {
    "status": "ok",
    "packages": 11,
-   "updated": "2026-12-18T22:47:09+00:00",
+   "updated": "2026-12-19T22:07:29+00:00",
    "latest": [
-    "net.joebruce.FakePicture 1.9.2.14"
+    "tom.maga.gm 1.2.1.1"
    ]
   },
   "https://cydia.ceadd.ca/": {
@@ -1358,11 +1365,11 @@
   },
   "https://crctdd.github.io/repo/": {
    "status": "ok",
-   "packages": 164,
-   "updated": "2026-12-18T22:47:09+00:00",
+   "packages": 166,
+   "updated": "2026-12-19T22:07:29+00:00",
    "latest": [
-    "com.crctdd.kbyj1 0.0.1",
-    "re.frida.server 17.32.1"
+    "com.crctdd.dockdaoying 0.0.1",
+    "com.crctdd.jyfypbj 0.0.1"
    ]
   },
   "https://creaturesurvive.github.io/": {
@@ -1392,7 +1399,7 @@
    ]
   },
   "https://dev4i.yourepo.com/": {
-   "status": "ok",
+   "status": "warn",
    "packages": 9,
    "updated": "2026-10-26T14:06:02+00:00",
    "latest": null
@@ -1490,7 +1497,7 @@
    "latest": null
   },
   "https://evelyn-ynam.yourepo.com/": {
-   "status": "ok",
+   "status": "warn",
    "packages": 23,
    "updated": "2026-10-26T14:06:02+00:00",
    "latest": null
@@ -1600,7 +1607,7 @@
    "latest": null
   },
   "https://huayuarc.yourepo.com/": {
-   "status": "ok",
+   "status": "warn",
    "packages": 385,
    "updated": "2026-10-26T14:06:35+00:00",
    "latest": null
@@ -1630,7 +1637,7 @@
    "latest": null
   },
   "https://iconomatic.yourepo.com/": {
-   "status": "ok",
+   "status": "warn",
    "packages": 1,
    "updated": "2026-10-26T14:06:02+00:00",
    "latest": null
@@ -1800,7 +1807,7 @@
    ]
   },
   "https://kotyanlife.info/cydiarepo/": {
-   "status": "dead",
+   "status": "ok",
    "packages": 9,
    "updated": "2015-02-13T10:07:14+00:00",
    "latest": null
@@ -1824,7 +1831,7 @@
    "latest": null
   },
   "https://l3tobeta.yourepo.com/": {
-   "status": "ok",
+   "status": "warn",
    "packages": 9,
    "updated": "2026-10-26T14:06:01+00:00",
    "latest": null
@@ -1998,7 +2005,7 @@
    "latest": null
   },
   "https://mtkdes1gn.yourepo.com/": {
-   "status": "ok",
+   "status": "warn",
    "packages": 21,
    "updated": "2026-10-26T14:06:01+00:00",
    "latest": null
@@ -2106,7 +2113,7 @@
    "latest": null
   },
   "https://ok95.yourepo.com/": {
-   "status": "ok",
+   "status": "warn",
    "packages": 39,
    "updated": "2026-10-26T14:06:35+00:00",
    "latest": null
@@ -2612,7 +2619,7 @@
    "latest": null
   },
   "https://ter4m.yourepo.com/": {
-   "status": "ok",
+   "status": "warn",
    "packages": 2,
    "updated": "2026-10-26T14:06:04+00:00",
    "latest": null
