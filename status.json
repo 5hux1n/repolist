@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T22:22:48+00:00",
+ "generated": "2026-12-22T01:24:00+00:00",
  "repos": {
   "https://apt.mjh.im/": {
    "status": "ok",
@@ -81,11 +81,11 @@
   "https://flex2areo.github.io/": {
    "status": "ok",
    "packages": 7,
-   "updated": "2026-12-20T22:22:48+00:00",
+   "updated": "2026-12-22T01:24:00+00:00",
    "latest": [
-    "com.flex2areo.apptools14 2.1.5",
-    "com.flex2areo.apptools15rootless 3.0.1",
-    "com.flex2areo.apptools15roothide 3.0.1"
+    "com.flex2areo.appprotect 2.5.1",
+    "com.flex2areo.apptools15rootless 3.0.2",
+    "com.flex2areo.apptools15roothide 3.0.2"
    ]
   },
   "https://invalidunit.github.io/repo/": {
@@ -115,12 +115,10 @@
   },
   "https://repo.chariz.com/": {
    "status": "ok",
-   "packages": 192,
-   "updated": "2026-12-20T22:22:48+00:00",
+   "packages": 193,
+   "updated": "2026-12-22T01:24:00+00:00",
    "latest": [
-    "com.spark.snowboard 2.0.6",
-    "com.ps.emozoom 1.0.3",
-    "com.antonym.hushline 1.0.0"
+    "com.antonym.windup 1.0.0"
    ]
   },
   "https://getzbra.com/repo/": {
@@ -137,12 +135,12 @@
   },
   "https://havoc.app/": {
    "status": "ok",
-   "packages": 550,
-   "updated": "2026-12-18T22:47:09+00:00",
+   "packages": 551,
+   "updated": "2026-12-22T01:24:00+00:00",
    "latest": [
-    "com.zqbb.hello.keyboard.ai 6.8.0-8",
-    "dev.bechou.median 2.1.1",
-    "com.whoops.alwayslit 1.0.0"
+    "com.juanillo62gm.darkboardxs 4.0.0",
+    "com.juanillo62gm.lbxsextensions 4.0.0",
+    "com.juanillo62gm.lightboardxs 4.0.0"
    ]
   },
   "https://roothide.github.io/": {
@@ -253,12 +251,12 @@
   },
   "https://byg.iosios.net/": {
    "status": "ok",
-   "packages": 976,
-   "updated": "2026-12-19T22:07:29+00:00",
+   "packages": 982,
+   "updated": "2026-12-22T01:24:00+00:00",
    "latest": [
-    "byg.iosios.net.telegramnoforceupdate 1.0.0",
-    "byg.iosios.net.sileotranslate.roothide 0.1.0-beta3",
-    "byg.iosios.net.dumpapp.wechat 3.0.0"
+    "byg.iosios.net.jibocleaner 1.5.3",
+    "com.spark.snowboardapplication 2.0.6",
+    "com.spark.snowboard.sharesheets 2.0.6"
    ]
   },
   "https://trollstorex.github.io/repo/": {
@@ -268,7 +266,7 @@
    "latest": null
   },
   "https://wwg135.github.io/": {
-   "status": "dead",
+   "status": "warn",
    "packages": 356,
    "updated": "2026-11-06T00:16:37+00:00",
    "latest": [
@@ -294,9 +292,9 @@
   "https://sini921.github.io/": {
    "status": "ok",
    "packages": 196,
-   "updated": "2026-12-20T22:22:48+00:00",
+   "updated": "2026-12-22T01:24:00+00:00",
    "latest": [
-    "com.jiboteng.sileotranslate 0.1.0-beta7"
+    "com.sini921.randommagic 0.0.1-8"
    ]
   },
   "https://cydia.dumpapp.com/": {
@@ -522,9 +520,9 @@
   "https://0xkuj.yourepo.com/": {
    "status": "ok",
    "packages": 53,
-   "updated": "2026-12-17T22:48:55+00:00",
+   "updated": "2026-12-22T01:24:00+00:00",
    "latest": [
-    "com.0xkuj.speedads2k26 1.4.2"
+    "com.0xkuj.speedads2k26 1.4.3"
    ]
   },
   "http://tigisoftware.com/repo/": {
@@ -550,9 +548,9 @@
   "https://nathan4s.lol/repo/": {
    "status": "ok",
    "packages": 35,
-   "updated": "2026-12-19T22:07:29+00:00",
+   "updated": "2026-12-22T01:24:00+00:00",
    "latest": [
-    "com.nathan.dynamicnotland 1.4.3"
+    "com.nathan.dobbyshim 1.2"
    ]
   },
   "https://opa334.github.io/beta/": {
@@ -562,7 +560,7 @@
    "latest": null
   },
   "https://repo.daus.ch/": {
-   "status": "dead",
+   "status": "warn",
    "packages": 7,
    "updated": "2020-07-12T18:02:13+00:00",
    "latest": null
@@ -589,10 +587,10 @@
   },
   "https://repo.icrazeios.com/": {
    "status": "ok",
-   "packages": 87,
-   "updated": "2026-12-16T08:56:13+00:00",
+   "packages": 88,
+   "updated": "2026-12-22T01:24:00+00:00",
    "latest": [
-    "com.galacticdev.isponsorblock 1.3.4"
+    "com.icraze.boringsslcertfix 1.0"
    ]
   },
   "https://dhinakg.github.io/repo/": {
@@ -630,7 +628,7 @@
    "latest": null
   },
   "http://repo.qqtlr.com/": {
-   "status": "dead",
+   "status": "warn",
    "packages": 765,
    "updated": "2026-02-02T06:43:09+00:00",
    "latest": null
@@ -650,9 +648,10 @@
   "https://yourepo.com/": {
    "status": "ok",
    "packages": 2608,
-   "updated": "2026-12-20T22:22:48+00:00",
+   "updated": "2026-12-22T01:24:00+00:00",
    "latest": [
-    "com.i0stweak3r.ezcompleteui 7.2.60"
+    "com.0xkuj.speedads2k26 1.4.3",
+    "com.i0stweak3r.ezcompleteui 7.2.62"
    ]
   },
   "https://brendonjkding.github.io/": {
@@ -684,23 +683,23 @@
   "https://apt.bitilly.cn/": {
    "status": "ok",
    "packages": 96,
-   "updated": "2026-12-20T22:22:48+00:00",
+   "updated": "2026-12-22T01:24:00+00:00",
    "latest": [
-    "com.hx.bluetoothbatteryalert 5.2.10"
+    "com.hx.bluetoothbatteryalert 5.2.35"
    ]
   },
   "https://mlgm66.github.io/": {
    "status": "ok",
    "packages": 30,
-   "updated": "2026-12-19T22:07:29+00:00",
+   "updated": "2026-12-22T01:24:00+00:00",
    "latest": [
-    "com.mlgm.clippa 1.3",
-    "com.mlgm.fila 1.2.4",
-    "com.mlgm.idata 1.3.9"
+    "com.mlgm.actra 2.0.1",
+    "com.mlgm.clippa 1.3.1",
+    "com.mlgm.fila 1.2.5"
    ]
   },
   "https://huayuarc.github.io/": {
-   "status": "dead",
+   "status": "warn",
    "packages": 2,
    "updated": "2026-12-17T00:58:30+00:00",
    "latest": [
@@ -757,9 +756,9 @@
   "https://michaelmelita1.github.io/": {
    "status": "ok",
    "packages": 20,
-   "updated": "2026-12-13T07:58:42+00:00",
+   "updated": "2026-12-22T01:24:00+00:00",
    "latest": [
-    "com.michaelmelita1.nativeaod 1.0.3"
+    "com.michaelmelita1.bettercam64 1.1.2"
    ]
   },
   "https://repo.misty.moe/apt/": {
@@ -811,7 +810,7 @@
    "latest": null
   },
   "https://zerui18.github.io/zx02/": {
-   "status": "dead",
+   "status": "warn",
    "packages": 8,
    "updated": "2023-05-10T05:42:00+00:00",
    "latest": null
@@ -819,9 +818,9 @@
   "https://wkkyy00.github.io/": {
    "status": "ok",
    "packages": 473,
-   "updated": "2026-12-20T22:22:48+00:00",
+   "updated": "2026-12-22T01:24:00+00:00",
    "latest": [
-    "com.wkk.wechatx 2.7-1"
+    "com.wkk.wechatx 2.7-2"
    ]
   },
   "https://level3tjg.me/repo/": {
@@ -863,9 +862,9 @@
   "https://apt.owngoal.dev/": {
    "status": "ok",
    "packages": 46,
-   "updated": "2026-12-20T22:22:48+00:00",
+   "updated": "2026-12-22T01:24:00+00:00",
    "latest": [
-    "wiki.qaq.fila 0.8.9"
+    "wiki.qaq.apelin 0.4.19"
    ]
   },
   "https://biucheung.github.io/tellmyfriends/": {
@@ -933,9 +932,9 @@
   "https://i0s-tweak3r-betas.yourepo.com/": {
    "status": "ok",
    "packages": 71,
-   "updated": "2026-12-20T22:22:48+00:00",
+   "updated": "2026-12-22T01:24:00+00:00",
    "latest": [
-    "com.i0stweak3r.ezcompleteui 7.2.60"
+    "com.i0stweak3r.ezcompleteui 7.2.62"
    ]
   },
   "https://ichitaso.com/apt/": {
@@ -1257,7 +1256,7 @@
    "latest": null
   },
   "https://applevegas.github.io/": {
-   "status": "dead",
+   "status": "warn",
    "packages": 3,
    "updated": "2024-06-07T21:32:27+00:00",
    "latest": null
@@ -1337,9 +1336,9 @@
   "https://deb.hotbrainapp.com/": {
    "status": "ok",
    "packages": 11,
-   "updated": "2026-12-19T22:07:29+00:00",
+   "updated": "2026-12-22T01:24:00+00:00",
    "latest": [
-    "tom.maga.gm 1.2.1.1"
+    "net.joebruce.UninstallGuard 1.5.6.5"
    ]
   },
   "https://cydia.ceadd.ca/": {
@@ -1395,9 +1394,9 @@
   "https://6gr8.github.io/deno.io/": {
    "status": "ok",
    "packages": 11,
-   "updated": "2026-12-12T10:07:37+00:00",
+   "updated": "2026-12-22T01:24:00+00:00",
    "latest": [
-    "com.den.power 1.0"
+    "com.den.twigalaxy 1.15"
    ]
   },
   "https://dev4i.yourepo.com/": {
@@ -1559,7 +1558,7 @@
    "latest": null
   },
   "https://gstpsk.github.io/cydia/": {
-   "status": "warn",
+   "status": "ok",
    "packages": 1,
    "updated": "2019-05-06T15:34:40+00:00",
    "latest": null
@@ -1627,7 +1626,7 @@
    "latest": null
   },
   "https://marcoianne.github.io/": {
-   "status": "dead",
+   "status": "warn",
    "packages": 2,
    "updated": "2019-04-28T19:08:16+00:00",
    "latest": null
@@ -1971,7 +1970,7 @@
    "latest": null
   },
   "https://miroppb.com/repo/": {
-   "status": "dead",
+   "status": "warn",
    "packages": 1,
    "updated": "2024-10-15T15:28:01+00:00",
    "latest": null
@@ -2247,7 +2246,7 @@
    "latest": null
   },
   "https://cydia.ppsspp.org/": {
-   "status": "dead",
+   "status": "warn",
    "packages": 2,
    "updated": "2019-01-30T14:39:32+00:00",
    "latest": null
