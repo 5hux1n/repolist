@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-25T23:26:33+00:00",
+ "generated": "2026-12-26T22:49:14+00:00",
  "repos": {
   "https://apt.mjh.im/": {
    "status": "ok",
    "packages": 61,
-   "updated": "2026-12-15T14:40:32+00:00",
+   "updated": "2026-12-26T22:49:14+00:00",
    "latest": [
-    "im.mjh.tgm 1.3.2",
-    "im.mjh.tgm.roothide 1.3.2",
-    "im.mjh.wctabbarglass 1.0.5"
+    "hongguofn.roothide 2.3.1",
+    "hongguofn 2.3.1",
+    "fanqiefn.roothide 3.6.1"
    ]
   },
   "https://opa334.github.io/": {
@@ -31,11 +31,11 @@
   "http://apt.htv123.com/": {
    "status": "ok",
    "packages": 23,
-   "updated": "2026-12-22T23:49:59+00:00",
+   "updated": "2026-12-26T22:49:14+00:00",
    "latest": [
-    "com.xybp888.callassist16.dopamine 3.8.0",
-    "com.xybp888.callassist16.dopamine.roothide 3.8.0",
-    "com.xybp888.callassist17.dopamine 2.8.8"
+    "com.xybp888.callassist16.dopamine 3.8.3",
+    "com.xybp888.callassist16.dopamine.roothide 3.8.3",
+    "com.xybp888.callassist17.dopamine 2.9.1"
    ]
   },
   "https://jailrepo.initnil.com/": {
@@ -77,19 +77,18 @@
   "https://flex2areo.github.io/": {
    "status": "ok",
    "packages": 8,
-   "updated": "2026-12-25T23:26:33+00:00",
+   "updated": "2026-12-26T22:49:14+00:00",
    "latest": [
-    "com.flex2areo.appprotect 2.5.2",
-    "com.flex2areo.apptools15rootless 3.0.7",
-    "com.flex2areo.apptools15roothide 3.0.7"
+    "com.flex2areo.apptools15rootless 3.0.8",
+    "com.flex2areo.apptools15roothide 3.0.8"
    ]
   },
   "https://invalidunit.github.io/repo/": {
    "status": "ok",
    "packages": 66,
-   "updated": "2026-12-15T14:40:32+00:00",
+   "updated": "2026-12-26T22:49:14+00:00",
    "latest": [
-    "com.nan.bindfs 0.7.5-1"
+    "com.nan.bindfs 0.7.7"
    ]
   },
   "https://apt.25mao.com/": {
@@ -150,12 +149,12 @@
   },
   "https://repo.cypwn.xyz/": {
    "status": "ok",
-   "packages": 1231,
-   "updated": "2026-12-24T23:27:43+00:00",
+   "packages": 1233,
+   "updated": "2026-12-26T22:49:14+00:00",
    "latest": [
-    "xyz.cypwn.classicplayer 1.0.3",
-    "xyz.cypwn.clay-ui 1.6.4",
-    "xyz.cypwn.cloaky2 8.1.1"
+    "xyz.cypwn.5rowpro 1.20.0k",
+    "xyz.cypwn.drift 1.2.0",
+    "xyz.cypwn.playnomore 1.12.5k"
    ]
   },
   "https://build.frida.re/": {
@@ -169,9 +168,9 @@
   "https://apt.alfhaily.me/": {
    "status": "ok",
    "packages": 1,
-   "updated": "2026-12-10T08:18:59+00:00",
+   "updated": "2026-12-26T22:49:14+00:00",
    "latest": [
-    "me.alfhaily.rocket 4.27.6"
+    "me.alfhaily.rocket 4.27.7"
    ]
   },
   "https://apt.fouadraheb.com/": {
@@ -233,11 +232,11 @@
   "http://repo.cydiabc.top/": {
    "status": "ok",
    "packages": 3830,
-   "updated": "2026-12-25T23:26:33+00:00",
+   "updated": "2026-12-26T22:49:14+00:00",
    "latest": [
-    "com.cydiabc.boringsslcertfix-roothide 1.2",
-    "com.cydiabc.boringsslcertfix-rootless 1.2",
-    "com.cydiabc.mobilebackupfix-roothide 1.0"
+    "com.cydiabc.callassist16-roothide 3.8.3",
+    "com.cydiabc.callassist16.dopamine 3.8.3",
+    "com.cydiabc.callassist17-roothide 2.9.1"
    ]
   },
   "https://repo.snailovet.com/": {
@@ -299,10 +298,10 @@
   "https://cydia.dumpapp.com/": {
    "status": "ok",
    "packages": 2,
-   "updated": "2026-12-23T23:44:21+00:00",
+   "updated": "2026-12-26T22:49:14+00:00",
    "latest": [
-    "com.dumpapp.wechat-rootless 3.0.2",
-    "com.dumpapp.wechat 3.0.2"
+    "com.dumpapp.wechat-rootless 3.0.4",
+    "com.dumpapp.wechat 3.0.4"
    ]
   },
   "https://qi-ting-zhang.github.io/sileo/": {
@@ -356,11 +355,11 @@
   "https://apt.cydiabc.top/": {
    "status": "ok",
    "packages": 3830,
-   "updated": "2026-12-25T23:26:33+00:00",
+   "updated": "2026-12-26T22:49:14+00:00",
    "latest": [
-    "com.cydiabc.boringsslcertfix-roothide 1.2",
-    "com.cydiabc.boringsslcertfix-rootless 1.2",
-    "com.cydiabc.mobilebackupfix-roothide 1.0"
+    "com.cydiabc.callassist16-roothide 3.8.3",
+    "com.cydiabc.callassist16.dopamine 3.8.3",
+    "com.cydiabc.callassist17-roothide 2.9.1"
    ]
   },
   "https://apt.razerxj.com/": {
@@ -438,13 +437,13 @@
   "https://repo.susubaby.cn/": {
    "status": "ok",
    "packages": 11,
-   "updated": "2026-12-16T08:56:13+00:00",
+   "updated": "2026-12-26T22:49:14+00:00",
    "latest": [
-    "com.jkclub.app 1.0.9"
+    "com.jkclub.app 1.1.0"
    ]
   },
   "https://apt.touchsprite.com/": {
-   "status": "ok",
+   "status": "warn",
    "packages": 2,
    "updated": "2026-11-19T01:13:08+00:00",
    "latest": [
@@ -646,9 +645,9 @@
   "https://yourepo.com/": {
    "status": "ok",
    "packages": 2609,
-   "updated": "2026-12-22T23:49:59+00:00",
+   "updated": "2026-12-26T22:49:14+00:00",
    "latest": [
-    "com.yourepo.cydiageek.preferenceloaderfix 1.0.0"
+    "com.i0stweak3r.ezcompleteui 7.2.66"
    ]
   },
   "https://brendonjkding.github.io/": {
@@ -689,11 +688,11 @@
   "https://mlgm66.github.io/": {
    "status": "ok",
    "packages": 30,
-   "updated": "2026-12-22T01:24:00+00:00",
+   "updated": "2026-12-26T22:49:14+00:00",
    "latest": [
-    "com.mlgm.actra 2.0.1",
-    "com.mlgm.clippa 1.3.1",
-    "com.mlgm.fila 1.2.5"
+    "com.mlgm.actra 2.1",
+    "com.mlgm.fila 1.2.8",
+    "com.mlgm.pulloverx 2.0.2"
    ]
   },
   "https://huayuarc.github.io/": {
@@ -816,9 +815,9 @@
   "https://wkkyy00.github.io/": {
    "status": "ok",
    "packages": 379,
-   "updated": "2026-12-25T23:26:33+00:00",
+   "updated": "2026-12-26T22:49:14+00:00",
    "latest": [
-    "com.wkk.wechatx 2.7-5"
+    "com.wkk.wechatx 2.7-6"
    ]
   },
   "https://level3tjg.me/repo/": {
@@ -860,11 +859,11 @@
   "https://apt.owngoal.dev/": {
    "status": "ok",
    "packages": 46,
-   "updated": "2026-12-25T23:26:33+00:00",
+   "updated": "2026-12-26T22:49:14+00:00",
    "latest": [
-    "com.icli.icli 1.2.1",
-    "wiki.qaq.apelin 0.4.22",
-    "wiki.qaq.fila 0.8.13"
+    "wiki.qaq.apelin 0.4.23",
+    "wiki.qaq.claude 2.1.358-1",
+    "wiki.qaq.codex 0.180.0"
    ]
   },
   "https://biucheung.github.io/tellmyfriends/": {
@@ -932,9 +931,9 @@
   "https://i0s-tweak3r-betas.yourepo.com/": {
    "status": "ok",
    "packages": 71,
-   "updated": "2026-12-22T01:24:00+00:00",
+   "updated": "2026-12-26T22:49:14+00:00",
    "latest": [
-    "com.i0stweak3r.ezcompleteui 7.2.62"
+    "com.i0stweak3r.ezcompleteui 7.2.66"
    ]
   },
   "https://ichitaso.com/apt/": {
@@ -1367,7 +1366,7 @@
   },
   "https://crctdd.github.io/repo/": {
    "status": "ok",
-   "packages": 166,
+   "packages": 165,
    "updated": "2026-12-25T23:26:33+00:00",
    "latest": [
     "com.crctdd.audioboost 0.0.2"
@@ -1928,7 +1927,7 @@
    "latest": null
   },
   "https://mbo42.com/repo/": {
-   "status": "ok",
+   "status": "warn",
    "packages": 6,
    "updated": "2022-06-07T08:23:42+00:00",
    "latest": null
